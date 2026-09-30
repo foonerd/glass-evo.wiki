@@ -1,1 +1,35 @@
-Welcome to the glass-evo wiki!
+# glass-evo
+
+The native face for Volumio players: browse, queue and playback on the device's own screen, drawn by Glass's engine, with no browser on the device. Part of the [evo framework](https://evoframework.org) family. A greenfield project: there is nothing to install yet, and these pages fill in as the work lands.
+
+## What it is
+
+Volumio installs and runs as it always has, its Node backend and every plugin included. The [Glass](https://github.com/foonerd/glass) plugin is the driver, and the Glass interface is a choice: a switch in the plugin fetches glass-evo and hands the device screen to it, with the kiosk browser off while it is on, and back when it is off. A player that keeps Volumio's kiosk keeps it, with Glass as the display it is today.
+
+On the screen, the face brings:
+
+- Now playing with Glass's meters and the community's themes.
+- Browse across every source a plugin provides, the queue, transport and volume.
+- Every settings page, rendered from the same UIConfig data the web interface renders, so a plugin needs nothing of its own to appear.
+- The idle faces when nothing plays: a clock, the weather, and what themes bring.
+
+Phones and computers keep Volumio's web interface in their own browsers. Remotes show the same face through Glass's channel, and the browser is a second target from the start.
+
+## The look
+
+The look follows the artwork: the cover fills the screen softly blurred, the controls sit on frosted glass above it, and the colours are sampled from the artwork, so the whole face changes mood with every album. The design language is [Artwork One](https://community.volumio.com/t/artwork-one-a-new-interface-for-volumio-os-work-in-progress/77568)'s, credited; the screen set follows [Now Playing](https://github.com/patrickkfkan/volumio-now-playing).
+
+## Relation to Glass
+
+glass-evo is built on Glass's crates rather than beside them: the renderer, the theme engine, the channel and the fonts. The screen itself, its driver, rotation, pointer, touch and backlight, is one model shared by both and set in the Glass Manager's Screen tab, so a player set up for Glass is set up for the face.
+
+## Status
+
+The repository holds the scaffold: the workspace, the toolchain pin, the workshop check and CI. No release. Follow the [changelog](https://github.com/foonerd/glass-evo/blob/main/CHANGELOG.md) for what lands.
+
+## Pages
+
+- [[Home]]: this page.
+- [[Choosing-the-Glass-interface]]: the switch, what it takes over and what it gives back. Written when the switch ships.
+- [[The-Screen]]: driver, rotation, pointer, touch and backlight, shared with Glass. Written with the Screen tab.
+- [[Credits]]: where the ideas came from.
