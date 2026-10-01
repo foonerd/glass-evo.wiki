@@ -31,6 +31,7 @@ format = %H:%M
 ink = ink
 opacity = 0.86
 glass = 0.55
+tint = tint
 
 [date]
 show = off
@@ -39,6 +40,7 @@ format = %A %-d %B
 ink = ink
 opacity = 0.86
 glass = 0.55
+tint = tint
 
 [measure]
 bar = 72
@@ -66,12 +68,14 @@ That is the built-in look written out; [`themes/Example/face.txt`](https://githu
 | `clock.ink` | `ink` or `#rrggbb` | The clock's own colour. |
 | `clock.opacity` | 0.1 to 1 | The clock's opacity. |
 | `clock.glass` | 0 to 1 | How much of the glass behind the clock shows, and behind a date standing with it; 0 for no glass. |
+| `clock.tint` | `tint` or `#rrggbb` | The colour of the clock's glass; `tint` is the theme's tint. |
 | `date.show` | `on`, `off` | Whether the date shows when nothing plays. |
 | `date.format` | a pattern | What the date says: `%A %-d %B` is Thursday 1 October, `%a %-d %b %Y` is Thu 1 Oct 2026, `%d/%m/%Y` is 01/10/2026, `%Y-%m-%d` is 2026-10-01. |
 | `date.place` | `top`, `above`, `below` | At the top of the screen on a glass of its own, or above or below the clock on the clock's. With no clock, a date placed with it takes the middle. |
 | `date.ink` | `ink` or `#rrggbb` | The date's own colour. |
 | `date.opacity` | 0.1 to 1 | The date's opacity. |
 | `date.glass` | 0 to 1 | How much of the glass behind a date at the top shows; 0 for none. |
+| `date.tint` | `tint` or `#rrggbb` | The colour of the glass behind a date at the top; a date with the clock is on the clock's glass. |
 | `measure.bar` | 48 to 240 | The bar's height, in units of a 720th of the picture's height. |
 | `measure.clock` | 48 to 360 | The clock's height, in the same units. |
 | `measure.date` | 16 to 200 | The date's height, in the same units. |
@@ -99,4 +103,4 @@ Copy the theme's folder to `/data/INTERNAL/glass/faces/` on the player, so that 
 
 ## What the user sets over a theme
 
-On the same panel: the colours from the artwork or their own, the glass's opacity, frost with a word on whether it suits the board, the clock and the date each with a switch and a pattern, the date's place, the navigation, the clock and the date each with a colour, an opacity and a size of its own, and the reset. Each is one of the keys above, kept in the display's configuration as `face.<key>`, and wins over the theme.
+On the same panel: the colours from the artwork or their own, the glass's opacity, frost with a word on whether it suits the board, the clock and the date each with a switch and a pattern, the date's place, the navigation, the clock and the date each with a colour, an opacity and a size of its own, the clock's glass and the date's each in a colour of its own, and the reset. Each is one of the keys above, kept in the display's configuration as `face.<key>`, and wins over the theme.
