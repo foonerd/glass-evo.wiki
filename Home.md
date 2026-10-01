@@ -30,6 +30,7 @@ Early releases, for testing on players where the Glass interface has been chosen
 ## Pages
 
 - [[Home]]: this page.
-- [[Choosing-the-Glass-interface]]: the switch, what it takes over and what it gives back. Written when the switch ships.
-- [[The-Screen]]: driver, rotation, pointer, touch and backlight, shared with Glass. Written with the Screen tab.
+- [[Choosing-the-Glass-interface]]: the switch, what it takes over and what it gives back.
+- [[The-Screen]]: rotation, pointer, touch and backlight, shared with Glass, and what glass-evo adds to the Screen tab.
+- [[Face-Themes]]: the looks that ship, the look panel, and how to make a face theme.
 - [[Credits]]: where the ideas came from.
