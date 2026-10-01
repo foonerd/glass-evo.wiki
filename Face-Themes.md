@@ -1,6 +1,6 @@
 # Face themes
 
-A face theme sets how glass-evo's own pieces look: the bar of controls, the sheet above it, the clock. It is a folder with one text file, `face.txt`, written the way meter themes are: sections of `key = value`. What a theme leaves out keeps the built-in look, and what the user sets in the Glass Manager goes over the theme, key for key.
+A face theme sets how glass-evo's own pieces look and read: the bar of controls, the sheet above it, the clock and the date. It is a folder with one text file, `face.txt`, written the way meter themes are: sections of `key = value`. What a theme leaves out keeps the built-in look, and what the user sets in the Glass Manager goes over the theme, key for key.
 
 The format is provisional until the first full preview of glass-evo: names may still move, and this page moves with them. A key a face does not know is passed over, so a theme written for a later glass-evo still draws on an earlier one.
 
@@ -14,7 +14,6 @@ name = Example
 tint = artwork
 accent = artwork
 ink = #f2f2f5
-plate = #000000
 
 [glass]
 bar = 0.75
@@ -27,13 +26,24 @@ ink = ink
 opacity = 1.0
 
 [clock]
+show = on
+format = %H:%M
 ink = ink
 opacity = 0.86
-plate = 0.55
+glass = 0.55
+
+[date]
+show = off
+place = top
+format = %A %-d %B
+ink = ink
+opacity = 0.86
+glass = 0.55
 
 [measure]
 bar = 72
 clock = 144
+date = 40
 ```
 
 That is the built-in look written out; [`themes/Example/face.txt`](https://github.com/foonerd/glass-evo/blob/main/themes/Example/face.txt) in the repository is the same file with a note on every key. Start from it and change what you want.
@@ -46,19 +56,42 @@ That is the built-in look written out; [`themes/Example/face.txt`](https://githu
 | `colours.tint` | `artwork` or `#rrggbb` | The colour of glass. `artwork` takes it from the cover of what plays, made dark. |
 | `colours.accent` | `artwork` or `#rrggbb` | The colour of what is lit: a mode that is on, the More button while its sheet is open. `artwork` takes the cover's most vivid colour; a cover with no colour to speak of gives a near white. |
 | `colours.ink` | `#rrggbb` | Text and icons. |
-| `colours.plate` | `#rrggbb` | The plate behind text that sits on a picture, the clock's. |
 | `glass.bar`, `glass.sheet` | 0.1 to 1 | How much of the glass shows over the picture. Never under a tenth, so a control cannot be made invisible while it still takes a touch. |
 | `glass.hairline` | 0 to 1 | The line along a glass's inner edge. |
 | `glass.frost` | `auto`, `on`, `off` | Whether what lies under the glass is frosted while the theme moves. `auto` follows the board: on where a frame has room for it, off on the small ones. |
 | `buttons.ink` | `ink` or `#rrggbb` | The icons' own colour; `ink` is the theme's ink. |
 | `buttons.opacity` | 0.1 to 1 | The icons' opacity. |
+| `clock.show` | `on`, `off` | Whether there is a clock when nothing plays. |
+| `clock.format` | a pattern | What the clock says: `%H:%M` is 13:05, `%H:%M:%S` adds the seconds, `%-I:%M %p` is 1:05 PM. |
 | `clock.ink` | `ink` or `#rrggbb` | The clock's own colour. |
 | `clock.opacity` | 0.1 to 1 | The clock's opacity. |
-| `clock.plate` | 0 to 1 | The plate behind the clock; 0 for none. |
+| `clock.glass` | 0 to 1 | How much of the glass behind the clock shows, and behind a date standing with it; 0 for no glass. |
+| `date.show` | `on`, `off` | Whether the date shows when nothing plays. |
+| `date.format` | a pattern | What the date says: `%A %-d %B` is Thursday 1 October, `%a %-d %b %Y` is Thu 1 Oct 2026, `%d/%m/%Y` is 01/10/2026, `%Y-%m-%d` is 2026-10-01. |
+| `date.place` | `top`, `above`, `below` | At the top of the screen on a glass of its own, or above or below the clock on the clock's. With no clock, a date placed with it takes the middle. |
+| `date.ink` | `ink` or `#rrggbb` | The date's own colour. |
+| `date.opacity` | 0.1 to 1 | The date's opacity. |
+| `date.glass` | 0 to 1 | How much of the glass behind a date at the top shows; 0 for none. |
 | `measure.bar` | 48 to 240 | The bar's height, in units of a 720th of the picture's height. |
 | `measure.clock` | 48 to 360 | The clock's height, in the same units. |
+| `measure.date` | 16 to 200 | The date's height, in the same units. |
 
-`colors` is read for `colours`. The face size chosen in the Manager (normal, large, car) scales the measures together; a bar never takes more than a third of the picture.
+`colors` is read for `colours`. The face size chosen in the Manager (normal, large, car) scales the measures together; a bar never takes more than a third of the picture, and a line that would not fit the screen is set as large as fits.
+
+## Patterns
+
+A pattern says what shows and in which order, in the notation of `strftime`. The pieces most used:
+
+| Piece | Gives | Piece | Gives |
+| --- | --- | --- | --- |
+| `%H` | the hour of 24, 13 | `%A` | the day, Thursday |
+| `%I` | the hour of 12, 01 | `%a` | the day short, Thu |
+| `%M` | the minutes, 05 | `%d` | the day of the month, 01 |
+| `%S` | the seconds, 09 | `%B` | the month, October |
+| `%p` | AM or PM | `%b` | the month short, Oct |
+| `%Y` | the year, 2026 | `%m` | the month as a number, 10 |
+
+A minus after the per cent sign drops a leading zero: `%-d` is 1, `%-I` is 1. Anything else in a pattern stands as written: `%A, %B %-d` is Thursday, October 1. Day and month names are in English for now.
 
 ## Installing and choosing
 
@@ -66,4 +99,4 @@ Copy the theme's folder to `/data/INTERNAL/glass/faces/` on the player, so that 
 
 ## What the user sets over a theme
 
-On the same panel: the colours from the artwork or their own, the glass's opacity, frost with a word on whether it suits the board, the buttons and the clock on their own, and the reset. Each is one of the keys above, kept in the display's configuration as `face.<key>`, and wins over the theme.
+On the same panel: the colours from the artwork or their own, the glass's opacity, frost with a word on whether it suits the board, the clock and the date each with a switch and a pattern, the date's place, the navigation, the clock and the date each with a colour, an opacity and a size of its own, and the reset. Each is one of the keys above, kept in the display's configuration as `face.<key>`, and wins over the theme.
