@@ -9,6 +9,7 @@ The format is provisional until the first full preview of glass-evo: names may s
 ```ini
 [theme]
 name = Example
+description = The built-in look, written out
 
 [colours]
 tint = artwork
@@ -54,7 +55,8 @@ That is the built-in look written out; [`themes/Example/face.txt`](https://githu
 
 | Key | Values | What it sets |
 | --- | --- | --- |
-| `theme.name` | text | The theme's name. |
+| `theme.name` | text | The theme's name, the same as its folder's: letters, digits, spaces and `_ - . ( )`, up to 64. |
+| `theme.description` | text | A line about the look, shown under its name where it is chosen. |
 | `colours.tint` | `artwork` or `#rrggbb` | The colour of glass. `artwork` takes it from the cover of what plays, made dark. |
 | `colours.accent` | `artwork` or `#rrggbb` | The colour of what is lit: a mode that is on, the More button while its sheet is open. `artwork` takes the cover's most vivid colour; a cover with no colour to speak of gives a near white. |
 | `colours.ink` | `#rrggbb` | Text and icons. |
@@ -97,10 +99,35 @@ A pattern says what shows and in which order, in the notation of `strftime`. The
 
 A minus after the per cent sign drops a leading zero: `%-d` is 1, `%-I` is 1. Anything else in a pattern stands as written: `%A, %B %-d` is Thursday, October 1. Day and month names are in English for now.
 
+## The looks that ship
+
+glass-evo comes with four looks beside the built-in one, which follows the artwork. Each is a face theme like any other, in the repository under [`themes/`](https://github.com/foonerd/glass-evo/tree/main/themes), and a starting point for one's own.
+
+| Look | What it is |
+| --- | --- |
+| Dark Glass | Black glass, fairly solid, whatever the artwork. |
+| Clear | No backgrounds: the words and the buttons on the picture itself. |
+| Warm | Amber on brown glass. |
+| Night Drive | Large and high in contrast, for a glance while driving in the dark. |
+
 ## Installing and choosing
 
-Copy the theme's folder to `/data/INTERNAL/glass/faces/` on the player, so that `/data/INTERNAL/glass/faces/<Name>/face.txt` exists. The Glass Manager's Screen tab then offers it under **The face's look**. Choosing a theme takes it as its author made it: the user's own colours and opacities are put aside, to be set again over the new theme if wanted. **Reset to defaults** goes back to the built-in look.
+Copy the theme's folder to `/data/INTERNAL/glass/faces/` on the player, so that `/data/INTERNAL/glass/faces/<Name>/face.txt` exists. The Glass Manager's Screen tab then shows it under **How the screen looks**, in the row of looks, with its name and its description under a small likeness of the screen. A theme of the user's stands before a shipped look of the same name.
 
-## What the user sets over a theme
+Choosing a look takes it as its author made it; the adjustments start again over the new one, and going back to the look that is saved brings its adjustments back. Nothing reaches the player's screen until **Save**.
 
-On the same panel: the colours from the artwork or their own, the glass's opacity, frost with a word on whether it suits the board, the clock and the date each with a switch and a pattern, the date's place, the navigation, the clock and the date each with a colour, an opacity and a size of its own, the clock's glass and the date's each in a colour of its own, and the reset. Each is one of the keys above, kept in the display's configuration as `face.<key>`, and wins over the theme.
+![The look panel on the Manager's Screen tab](images/look-panel.png)
+
+## What the user adjusts over a look
+
+Under the row of looks, a likeness of the player's screen, when nothing plays and while music plays, and beside it a section for each part. A click on a part of the likeness opens its section. Each section says in a line how it stands.
+
+| Section | What it sets |
+| --- | --- |
+| Colours | The background colour and the highlight, each from the artwork or the user's own, and the colour of words and buttons. |
+| Backgrounds | How solid every background is, moved together, and whether what lies behind is blurred, with a word on whether that suits the player. |
+| Clock | Whether it shows, what it shows (a pattern offered or the user's own) and its size; behind More, its own colour, strength, background and background colour. |
+| Date | The same, and where it stands: the top of the screen, above the clock or below it. |
+| Buttons | Their size; behind More, their own colour and strength. |
+
+The adjustments are kept apart from the look: only what differs from the look is saved, so a theme that its author changes later shows the change. **Back to the look as it comes** drops the adjustments of the look in hand, and **Put everything back** returns the screen to the built-in look with no adjustments at all.
