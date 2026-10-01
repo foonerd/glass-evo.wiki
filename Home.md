@@ -25,7 +25,7 @@ glass-evo is built on Glass's crates rather than beside them: the renderer, the 
 
 ## Status
 
-The repository holds the scaffold: the workspace, the toolchain pin, the workshop check and CI. No release. Follow the [changelog](https://github.com/foonerd/glass-evo/blob/main/CHANGELOG.md) for what lands.
+Early releases, for testing on players where the Glass interface has been chosen: Glass's display with the face over it. A bar of controls on demand (previous, play or pause, next, volume, and More with repeat, random and mute), a clock when the player stands still, a face size for a hand at arm's length or a glance while driving, and from 0.1.5 a look that follows the artwork, frosted glass, the user's own colours, and [[Face-Themes]] for the community to make. Browse, the queue and search follow. The [changelog](https://github.com/foonerd/glass-evo/blob/main/CHANGELOG.md) has what lands.
 
 ## Pages
 

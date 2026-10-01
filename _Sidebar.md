@@ -3,6 +3,7 @@
 - [[Home]]
 - [[Choosing-the-Glass-interface]]
 - [[The-Screen]]
+- [[Face-Themes]]
 - [[Credits]]
 
 **Glass**

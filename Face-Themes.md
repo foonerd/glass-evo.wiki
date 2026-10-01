@@ -1,0 +1,69 @@
+# Face themes
+
+A face theme sets how glass-evo's own pieces look: the bar of controls, the sheet above it, the clock. It is a folder with one text file, `face.txt`, written the way meter themes are: sections of `key = value`. What a theme leaves out keeps the built-in look, and what the user sets in the Glass Manager goes over the theme, key for key.
+
+The format is provisional until the first full preview of glass-evo: names may still move, and this page moves with them. A key a face does not know is passed over, so a theme written for a later glass-evo still draws on an earlier one.
+
+## A theme, whole
+
+```ini
+[theme]
+name = Example
+
+[colours]
+tint = artwork
+accent = artwork
+ink = #f2f2f5
+plate = #000000
+
+[glass]
+bar = 0.75
+sheet = 0.78
+hairline = 0.12
+frost = auto
+
+[buttons]
+ink = ink
+opacity = 1.0
+
+[clock]
+ink = ink
+opacity = 0.86
+plate = 0.55
+
+[measure]
+bar = 72
+clock = 144
+```
+
+That is the built-in look written out; [`themes/Example/face.txt`](https://github.com/foonerd/glass-evo/blob/main/themes/Example/face.txt) in the repository is the same file with a note on every key. Start from it and change what you want.
+
+## The keys
+
+| Key | Values | What it sets |
+| --- | --- | --- |
+| `theme.name` | text | The theme's name. |
+| `colours.tint` | `artwork` or `#rrggbb` | The colour of glass. `artwork` takes it from the cover of what plays, made dark. |
+| `colours.accent` | `artwork` or `#rrggbb` | The colour of what is lit: a mode that is on, the More button while its sheet is open. `artwork` takes the cover's most vivid colour; a cover with no colour to speak of gives a near white. |
+| `colours.ink` | `#rrggbb` | Text and icons. |
+| `colours.plate` | `#rrggbb` | The plate behind text that sits on a picture, the clock's. |
+| `glass.bar`, `glass.sheet` | 0.1 to 1 | How much of the glass shows over the picture. Never under a tenth, so a control cannot be made invisible while it still takes a touch. |
+| `glass.hairline` | 0 to 1 | The line along a glass's inner edge. |
+| `glass.frost` | `auto`, `on`, `off` | Whether what lies under the glass is frosted while the theme moves. `auto` follows the board: on where a frame has room for it, off on the small ones. |
+| `buttons.ink` | `ink` or `#rrggbb` | The icons' own colour; `ink` is the theme's ink. |
+| `buttons.opacity` | 0.1 to 1 | The icons' opacity. |
+| `clock.ink` | `ink` or `#rrggbb` | The clock's own colour. |
+| `clock.opacity` | 0.1 to 1 | The clock's opacity. |
+| `clock.plate` | 0 to 1 | The plate behind the clock; 0 for none. |
+| `measure.bar` | 48 to 240 | The bar's height, in units of a 720th of the picture's height. |
+| `measure.clock` | 48 to 360 | The clock's height, in the same units. |
+
+`colors` is read for `colours`. The face size chosen in the Manager (normal, large, car) scales the measures together; a bar never takes more than a third of the picture.
+
+## Installing and choosing
+
+Copy the theme's folder to `/data/INTERNAL/glass/faces/` on the player, so that `/data/INTERNAL/glass/faces/<Name>/face.txt` exists. The Glass Manager's Screen tab then offers it under **The face's look**. Choosing a theme takes it as its author made it: the user's own colours and opacities are put aside, to be set again over the new theme if wanted. **Reset to defaults** goes back to the built-in look.
+
+## What the user sets over a theme
+
+On the same panel: the colours from the artwork or their own, the glass's opacity, frost with a word on whether it suits the board, the buttons and the clock on their own, and the reset. Each is one of the keys above, kept in the display's configuration as `face.<key>`, and wins over the theme.
