@@ -33,6 +33,14 @@ ink = ink
 opacity = 0.86
 glass = 0.55
 tint = tint
+face = type
+dial = station
+unlit = 0.08
+hands = ink
+marks = ink
+second = accent
+disc = style
+card = #17171a
 
 [date]
 show = off
@@ -49,7 +57,7 @@ clock = 144
 date = 40
 ```
 
-That is the built-in look written out; [`themes/Example/face.txt`](https://github.com/foonerd/glass-evo/blob/main/themes/Example/face.txt) in the repository is the same file with a note on every key. Start from it and change what you want.
+That is the built-in look written out, every key at the value it has when a theme leaves it out; [`themes/Example/face.txt`](https://github.com/foonerd/glass-evo/blob/main/themes/Example/face.txt) in the repository is the same file with a note on every key. Start from it and change what you want.
 
 ## The keys
 
@@ -89,7 +97,7 @@ That is the built-in look written out; [`themes/Example/face.txt`](https://githu
 | `measure.clock` | 48 to 720 | The clock's height, in the same units (to 360 before 0.1.13). |
 | `measure.date` | 16 to 360 | The date's height, in the same units (to 200 before 0.1.13). |
 
-`colors` is read for `colours`. The face size chosen in the Manager (normal, large, car) scales the measures together; a bar never takes more than a third of the picture. A clock or a date at the size a theme asks for is fitted to the screen: the date beside its glass and the margins, the clock in the whole width and in the height the date and the bar leave, its margin and its glass's room giving way first (from 0.1.13; before, the clock kept both and was never taller than half the picture). A size the user sets in the Manager is the user's: it is drawn as set, and what does not fit runs over the screen's edges.
+`colors` is read for `colours`, `#rgb` for a colour, `true`, `yes` and `1` for `on`, and `clock.plate` for `clock.glass`. The face size chosen in the Manager (normal, large, car) scales the measures together; a bar never takes more than a third of the picture. A clock or a date at the size a theme asks for is fitted to the screen: the date beside its glass and the margins, the clock in the whole width and in the height the date and the bar leave, its margin and its glass's room giving way first (from 0.1.13; before, the clock kept both and was never taller than half the picture). A size the user sets in the Manager is the user's: it is drawn as set, and what does not fit runs over the screen's edges.
 
 ## Patterns
 
@@ -133,8 +141,14 @@ Under the row of looks, a likeness of the player's screen, when nothing plays an
 | --- | --- |
 | Colours | The background colour and the highlight, each from the artwork or the user's own, and the colour of words and buttons. |
 | Backgrounds | How solid every background is, moved together, and whether what lies behind is blurred, with a word on whether that suits the player. |
-| Clock | Whether it shows, what it shows (a pattern offered or the user's own) and its size; behind More, its own colour, strength, background and background colour. |
-| Date | The same, and where it stands: the top of the screen, above the clock or below it. |
-| Buttons | Their size; behind More, their own colour and strength. |
+| Clock | Whether it shows, what it shows (a pattern offered or the user's own), its **Face** (In type, 7 segments, 16 segments, Flip clock, Dial with hands; for a dial its **Dial**: Station, Numbers, Roman numerals, Marks only) and its size, from half to four times the look's own. Behind More: its own colour, strength, background and background colour, and what its face has of its own: how much of an unlit segment shows, a dial's hands, marks and numerals, second hand and the disc behind the hands, a flip clock's cards. |
+| Date | Whether it shows, what it shows, its size (half to four times) and where it stands: the top of the screen, above the clock or below it; behind More, its own colour, strength and background. |
+| Buttons | Their size, from half to two and a half times the look's own; behind More, their own colour and strength. |
 
 The adjustments are kept apart from the look: only what differs from the look is saved, so a theme that its author changes later shows the change. **Back to the look as it comes** drops the adjustments of the look in hand, and **Put everything back** returns the screen to the built-in look with no adjustments at all.
+
+The clock's Face and its rows are shown where the installed glass-evo draws clock faces, 0.1.15 or later, with Glass 0.8.12 or later.
+
+## Where a look shows
+
+A look is the player's. It is drawn on the player's own screen while glass-evo holds it, in the Glass Manager's Face tab and Anymote where they carry the face ([[Choosing-the-Glass-interface]]), and on a remote display that runs the bundle ([[On-a-Remote-Display]]): the remote brings the look with the theme, a face theme of the user's included, and follows a change of it.

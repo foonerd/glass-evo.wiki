@@ -11,3 +11,6 @@
 
 - [Glass wiki](https://github.com/foonerd/glass/wiki)
 - [The Manager](https://github.com/foonerd/glass/wiki/Manager)
+- [Screen](https://github.com/foonerd/glass/wiki/Screen)
+- [Remotes](https://github.com/foonerd/glass/wiki/Remotes)
+- [Anymote](https://github.com/foonerd/glass/wiki/Anymote)
