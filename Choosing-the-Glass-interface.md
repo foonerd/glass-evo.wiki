@@ -34,3 +34,14 @@ While glass-evo owns the screen the kiosk is off, so glass-evo is the player's o
 The way back is always in the Manager, from any browser on the network: `http://<player>.local:5582/`, the Screen tab.
 
 See also [[The-Screen]] and [[Face-Themes]].
+
+## In a browser: the Face tab and Anymote
+
+From glass-evo 0.1.14 with Glass 0.8.10 the component carries the face for a browser as well: Glass's pipeline for a page with the face over the theme, one module the Manager serves to its Face tab and to Anymote. What those pages show is chosen on the Manager's Screen tab, "The Face tab and Anymote show":
+
+- **what the player's screen shows** (as it comes): the face while glass-evo holds the screen, the theme alone while the kiosk does;
+- **the Glass interface, always**: the face in the browser whoever holds the player's screen. A phone or a tablet on Anymote is then a Glass interface by itself: the clock when the player stands still, the bar and its sheet at a touch, in the look chosen for the player;
+- **the theme alone**: as before there was a choice.
+
+The face in a page is the face on the screen, the same code compiled for the browser: the look, the sizes, the clock's and the date's patterns are the player's, and a touch on a button acts on the player. An open page follows a change of the choice, or of the screen's owner, at once.
+
