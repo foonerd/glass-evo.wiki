@@ -8,7 +8,7 @@ A Glass remote display is another machine showing a player's meters: a second Ra
 | | Standalone | Bundle |
 | --- | --- | --- |
 | Linux (x64, armv8, armv7) | yes | yes, from glass-evo 0.1.18 |
-| Windows | yes | not yet |
+| Windows (10 or later, 64 bit) | yes | yes, from glass-evo 0.1.19 |
 | Android | yes | not yet |
 
 Where the bundle is not built yet, Anymote shows the same face in any browser, served by the player's manager at `/anymote`.
@@ -23,6 +23,16 @@ glass-evo-<version>-<arch>/remote/linux/install.sh
 ```
 
 SDL2 is needed (`sudo apt install libsdl2-2.0-0`). The installer is Glass's own and says which flavour it installed. The bundle takes the standalone's place and the standalone the bundle's when its archive is installed again: the settings, the cache and the menu entries (**Glass Remote**, **Glass Remote Settings**) stay. `install.sh --service` also starts the display with the session, for a screen on the wall. Glass's [Remotes](https://github.com/foonerd/glass/wiki/Remotes) page has everything else a remote does.
+
+## Installing the bundle on Windows
+
+Download `glass-evo-<version>-windows-x64.zip`, unpack it whole and run its installer in a PowerShell window, as the user who will run the display:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File glass-evo-<version>-windows-x64\remote\windows\install.ps1
+```
+
+The display and the installer scripts are signed, as Glass's are. The installer says which flavour it installed; the bundle takes the standalone's place under the same Start menu entries (**Glass Remote**, **Glass Remote Settings**), and the settings stay. `install.ps1 -Startup` also starts the display with the session. The clock reads Windows' local time.
 
 ## What it shows, and when
 
