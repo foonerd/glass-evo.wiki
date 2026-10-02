@@ -76,6 +76,13 @@ That is the built-in look written out; [`themes/Example/face.txt`](https://githu
 | `date.place` | `top`, `above`, `below` | At the top of the screen on a glass of its own, or above or below the clock on the clock's. With no clock, a date placed with it takes the middle. |
 | `date.ink` | `ink` or `#rrggbb` | The date's own colour. |
 | `date.opacity` | 0.1 to 1 | The date's opacity. |
+| `clock.face` | `type`, `seven`, `sixteen`, `flip`, `dial` | From 0.1.15: the clock set in the theme's type, or drawn: in seven or sixteen segments, on cards that fall, or with hands over a dial. A drawn face is as high as `measure.clock`, a dial twice that. |
+| `clock.dial` | `station`, `numbers`, `roman`, `plain` | A dial's style: bars and strong hands on a light disc, the hours in numbers, in Roman numerals, or marks alone. It has a second hand when `clock.format` shows seconds. |
+| `clock.unlit` | 0 to 0.5 | How much of an unlit segment shows. |
+| `clock.hands`, `clock.marks` | `ink` or `#rrggbb` | A dial's hands, and its marks and numerals; `ink` is the clock's ink (a station dial has dark ones of its own). |
+| `clock.second` | `accent` or `#rrggbb` | The second hand; `accent` is the look's (red on a station dial). |
+| `clock.disc` | `style`, `none` or `#rrggbb` | The disc behind a dial's hands: the style's own (light on a station dial, none on the others), none, or a colour. |
+| `clock.card` | `#rrggbb` | A flip clock's cards. |
 | `date.glass` | 0 to 1 | How much of the glass behind a date at the top shows; 0 for none. |
 | `date.tint` | `tint` or `#rrggbb` | The colour of the glass behind a date at the top; a date with the clock is on the clock's glass. |
 | `measure.bar` | 48 to 240 | The bar's height, in units of a 720th of the picture's height. |
