@@ -27,7 +27,7 @@ On the **Screen** tab:
 
 Each asks once before it goes. The tab lists what the take turned off, and the status sheet's Screen section names the owner and what the last take changed.
 
-![The Screen tab with glass-evo on the screen](images/screen-glass-evo.png)
+![The Screen tab with glass-evo on the screen of a Raspberry Pi](images/screen-glass-evo.png)
 
 ## How the screen is held
 
@@ -44,7 +44,7 @@ A touch on the bar or its sheet is the face's alone. A touch on the picture brin
 
 ## When the screen goes back by itself
 
-While glass-evo owns the screen the kiosk is off, so glass-evo is the player's only interface on it. Where it cannot be, the kiosk must: the screen goes back without being asked when glass-evo failed to start three times in a row, when its component is gone, or when Glass is turned off or removed. An upgrade of Glass keeps the screen. The Screen tab says why it went back.
+While glass-evo owns the screen the kiosk is off, so glass-evo is the player's only interface on it. Where it cannot be, the kiosk must: the screen goes back without being asked when glass-evo failed to start three times in a row, when its component is gone, or when Glass is turned off or removed. Three failed starts take about ten seconds from Glass 0.8.27 (before, three times the screensaver's delay, with the screen black meanwhile), and from Glass 0.8.28 the reason names what would not load where it is a graphics library. An upgrade of Glass keeps the screen. The Screen tab says why it went back.
 
 The way back is always in the Manager, from any browser on the network: `http://<player>.local:5582/`, the Screen tab.
 
