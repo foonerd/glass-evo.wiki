@@ -3,19 +3,19 @@
 A Glass remote display is another machine showing a player's meters: a second Raspberry Pi with a screen in another room, a PC by the desk. It comes in two flavours.
 
 - **Standalone**, from [Glass's releases](https://github.com/foonerd/glass/releases): the player's theme and nothing over it.
-- **Bundle**, from [glass-evo's releases](https://github.com/foonerd/glass-evo/releases): the same display with the Glass interface in it, the clock and the date when the player stands still and the bar of controls, in the look the player has.
+- **Bundle**, from [glass-evo's releases](https://github.com/foonerd/glass-evo/releases): the same display with the Glass interface in it: the clock and the date when the player stands still, and the bar of controls, in the look the player has.
 
 | | Standalone | Bundle |
 | --- | --- | --- |
-| Linux (x64, armv8, armv7) | yes | yes, from glass-evo 0.1.18 |
+| Linux (x64, armv8, armv7, and arm for ARMv6) | yes | yes, from glass-evo 0.1.18 |
 | Windows (10 or later, 64 bit) | yes | yes, from glass-evo 0.1.19 |
 | Android (7 or later) | yes | yes, from glass-evo 0.1.20 |
 
-For a device with nothing installed, Anymote shows the same face in any browser, served by the player's manager at `/anymote`.
+For a device with nothing installed, Anymote can show the same face in any browser, served by the player's manager at `/anymote`: a setting on the player's Screen tab says when ([[Choosing-the-Glass-interface]]).
 
 ## Installing the bundle on Linux
 
-Download `glass-evo-<version>-<arch>.tar.gz` for the machine (`x64` for a PC, `armv8` for a 64-bit Raspberry Pi OS, `armv7` for a 32-bit one), unpack it and run its installer as the user who will run the display:
+Download `glass-evo-<version>-<arch>.tar.gz` for the machine (`x64` for a PC, `armv8` for a 64-bit Raspberry Pi OS, `armv7` for a 32-bit one, `arm` for an ARMv6 board), unpack it and run its installer as the user who will run the display:
 
 ```sh
 tar xzf glass-evo-<version>-<arch>.tar.gz
@@ -40,12 +40,26 @@ Download `glass-evo-<version>-android.apk` to the phone or tablet, open it, and 
 
 ## What it shows, and when
 
-The remote's settings page, on port 5583 of the remote, says "with glass-evo" and the version under its title, and has **The Glass interface**:
+The remote's settings page, on port 5583 of the remote, ends the line under its title with "with glass-evo" and the version, and has a panel the standalone has not, **The Glass interface**, with one choice, "This remote shows":
 
-- **what the player's screen shows** (as installed): the face is drawn on the remote when glass-evo holds the player's own screen, and not when the kiosk does;
-- **the Glass interface always**: the face on this remote whatever the player's own screen does;
-- **the theme alone**: the remote as the standalone is.
+| Choice | While glass-evo owns the player's screen | While the kiosk owns it |
+| --- | --- | --- |
+| **what the player's screen shows** (as installed) | the theme with the face over it | the theme alone |
+| **the Glass interface always** | the theme with the face over it | the theme with the face over it |
+| **the theme alone** | the theme alone, as the standalone | the theme alone |
 
-The look is the player's: the remote brings the look chosen on the player's Screen tab, a face theme of the user's included, with the theme, and follows a change of it. The face is laid on the remote as on the player: the clock and the date while the player stands still, the picture behind them black past the countdown, the bar when the screen is touched or clicked.
+The choice is this remote's own, kept on the remote, and apart from the player's "The Face tab and Anymote show", which is for the browser views. The page's Status panel says how it stands now, **Glass interface: shown** or **not shown**, and the remote's log says why: what this remote is set to and whose the player's screen is.
 
-The controls need a touch screen or a mouse on the remote; the clock needs neither. The player needs Glass 0.8.20 or later.
+With the face shown, the remote is laid out as the player's screen is:
+
+- **While the player stands still**: the theme standing still, with the clock and the date over it where the look has them, and the bar of controls under them.
+- **While it plays**: the theme alone, until the screen is touched or clicked; the bar then comes, and leaves again by itself.
+- **A touch on the picture no longer plays or pauses.** It brings the bar or sends it away while music plays, and does nothing while the player stands still; a theme's own controls act as before. On the standalone remote, and on a bundle that shows the theme alone, a touch beside a theme's controls plays or pauses the player.
+
+The look is the player's: the remote brings the look chosen on the player's Screen tab, a face theme of the user's included, with the theme, and follows a change of it. The clock tells the remote's own time.
+
+The controls need a touch screen or a mouse on the remote; the clock needs neither. The player needs Glass 0.8.20 or later: an older one does not say whose its screen is, and "what the player's screen shows" then shows the theme alone.
+
+## Taking it out again
+
+Installing the standalone over the bundle puts the standalone back, with the settings kept. To remove the display altogether: `remote/linux/uninstall.sh` on Linux and `remote\windows\uninstall.ps1` on Windows, each from the unpacked archive (`--purge` and `-Purge` remove the settings and the cache as well); on Android, uninstall **Glass Remote**.
