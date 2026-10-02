@@ -4,6 +4,7 @@
 - [[Choosing-the-Glass-interface]]
 - [[The-Screen]]
 - [[Face-Themes]]
+- [[On-a-Remote-Display]]
 - [[Credits]]
 
 **Glass**
