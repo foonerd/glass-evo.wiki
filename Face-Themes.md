@@ -79,10 +79,10 @@ That is the built-in look written out; [`themes/Example/face.txt`](https://githu
 | `date.glass` | 0 to 1 | How much of the glass behind a date at the top shows; 0 for none. |
 | `date.tint` | `tint` or `#rrggbb` | The colour of the glass behind a date at the top; a date with the clock is on the clock's glass. |
 | `measure.bar` | 48 to 240 | The bar's height, in units of a 720th of the picture's height. |
-| `measure.clock` | 48 to 360 | The clock's height, in the same units. |
-| `measure.date` | 16 to 200 | The date's height, in the same units. |
+| `measure.clock` | 48 to 720 | The clock's height, in the same units (to 360 before 0.1.13). |
+| `measure.date` | 16 to 360 | The date's height, in the same units (to 200 before 0.1.13). |
 
-`colors` is read for `colours`. The face size chosen in the Manager (normal, large, car) scales the measures together; a bar never takes more than a third of the picture, and a line that would not fit the screen is set as large as fits.
+`colors` is read for `colours`. The face size chosen in the Manager (normal, large, car) scales the measures together; a bar never takes more than a third of the picture. A clock or a date at the size a theme asks for is fitted to the screen: the date beside its glass and the margins, the clock in the whole width and in the height the date and the bar leave, its margin and its glass's room giving way first (from 0.1.13; before, the clock kept both and was never taller than half the picture). A size the user sets in the Manager is the user's: it is drawn as set, and what does not fit runs over the screen's edges.
 
 ## Patterns
 
