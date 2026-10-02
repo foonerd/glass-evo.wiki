@@ -9,9 +9,9 @@ A Glass remote display is another machine showing a player's meters: a second Ra
 | --- | --- | --- |
 | Linux (x64, armv8, armv7) | yes | yes, from glass-evo 0.1.18 |
 | Windows (10 or later, 64 bit) | yes | yes, from glass-evo 0.1.19 |
-| Android | yes | not yet |
+| Android (7 or later) | yes | yes, from glass-evo 0.1.20 |
 
-Where the bundle is not built yet, Anymote shows the same face in any browser, served by the player's manager at `/anymote`.
+For a device with nothing installed, Anymote shows the same face in any browser, served by the player's manager at `/anymote`.
 
 ## Installing the bundle on Linux
 
@@ -33,6 +33,10 @@ powershell -ExecutionPolicy Bypass -File glass-evo-<version>-windows-x64\remote\
 ```
 
 The display and the installer scripts are signed, as Glass's are. The installer says which flavour it installed; the bundle takes the standalone's place under the same Start menu entries (**Glass Remote**, **Glass Remote Settings**), and the settings stay. `install.ps1 -Startup` also starts the display with the session. The clock reads Windows' local time.
+
+## Installing the bundle on Android
+
+Download `glass-evo-<version>-android.apk` to the phone or tablet, open it, and allow the install when Android asks about apps from this source. It is the same app as Glass's standalone remote, **Glass Remote**, signed with the same key: it installs over the standalone and keeps its players and settings, and the standalone installs over it again. Android itself refuses an app built on an older Glass than the one installed (the app's version, under its name in Android's app information, names the Glass it is built on and, on a bundle, "with glass-evo" and its version): change flavour to one built on the same Glass or a newer one, or uninstall first. The bar comes at a touch. Android 7 or later.
 
 ## What it shows, and when
 
