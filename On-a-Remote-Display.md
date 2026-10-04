@@ -44,7 +44,7 @@ The remote's settings page, on port 5583 of the remote, ends the line under its 
 
 | Choice | While glass-evo owns the player's screen | While the kiosk owns it |
 | --- | --- | --- |
-| **what the player's screen shows** (as installed) | the theme with the face over it | the theme alone |
+| **the Glass interface while glass-evo holds the player's screen** (as installed) | the theme with the face over it | the theme alone |
 | **the Glass interface always** | the theme with the face over it | the theme with the face over it |
 | **the theme alone** | the theme alone, as the standalone | the theme alone |
 
@@ -58,7 +58,7 @@ With the face shown, the remote is laid out as the player's screen is:
 
 The look is the player's: the remote brings the look chosen on the player's Screen tab, a face theme of the user's included, with the theme, and follows a change of it. The clock tells the remote's own time.
 
-The controls need a touch screen or a mouse on the remote; the clock needs neither. The player needs Glass 0.8.20 or later: an older one does not say whose its screen is, and "what the player's screen shows" then shows the theme alone.
+The controls need a touch screen or a mouse on the remote; the clock needs neither. The player needs Glass 0.8.20 or later: an older one does not say whose its screen is, and the first choice then shows the theme alone. Before Glass 0.8.36 the first choice read "what the player's screen shows".
 
 ## Taking it out again
 

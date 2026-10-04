@@ -25,6 +25,8 @@ On the **Screen** tab:
 - **Use glass-evo on the screen** hands the screen over. The plugins that bring a kiosk, where they are installed and on (Now Playing, Touch Display, Display Configuration), are turned off through the player's own plugin manager, then the kiosk's unit and the console on the first terminal (`volumio-kiosk`, `getty@tty1`), and every change is recorded with what it was before.
 - **Give the screen back to the kiosk** restores exactly what the take changed, in reverse order, and only where it is still as the take left it.
 
+From Glass 0.8.37 the Manager asks first whether the player's graphics can draw on the screen itself, where glass-evo would: the display tries the steps without drawing, while the kiosk still has the screen. Where they cannot, nothing is turned off, and the tab says what was found and offers **Try glass-evo on the screen anyway**.
+
 Each asks once before it goes. The tab lists what the take turned off, and the status sheet's Screen section names the owner and what the last take changed.
 
 ![The Screen tab with glass-evo on the screen of a Raspberry Pi](images/screen-glass-evo.png)
@@ -56,11 +58,11 @@ From glass-evo 0.1.14 with Glass 0.8.10 the component carries the face for a bro
 
 | Choice | While glass-evo owns the player's screen | While the kiosk owns it |
 | --- | --- | --- |
-| **what the player's screen shows** (as it comes) | the theme with the face over it | the theme alone |
+| **the Glass interface while glass-evo holds the player's screen** (as it comes) | the theme with the face over it | the theme alone |
 | **the Glass interface, always** | the theme with the face over it | the theme with the face over it |
 | **the theme alone** | the theme alone | the theme alone |
 
-- **what the player's screen shows** follows the owner of the player's screen. Once the screen is handed to glass-evo, the pages carry the face as the screen does. While the kiosk owns the screen, Glass's display there is the theme with no face, so the pages show the theme alone. On a player whose screen stays with the kiosk this choice and "the theme alone" show the same thing; they differ from the moment the screen is handed to glass-evo.
+- **the Glass interface while glass-evo holds the player's screen** (before Glass 0.8.36 it read "what the player's screen shows") follows the owner of the player's screen. Once the screen is handed to glass-evo, the pages carry the face as the screen does. While the kiosk owns the screen, Glass's display there is the theme with no face, so the pages show the theme alone. On a player whose screen stays with the kiosk this choice and "the theme alone" show the same thing; they differ from the moment the screen is handed to glass-evo.
 - **the Glass interface, always** puts the face in the browser whoever owns the player's screen. A phone or a tablet on Anymote is then a Glass interface by itself, with the player's own screen left to the kiosk.
 - **the theme alone** keeps the face out of the browser, also while glass-evo owns the player's screen.
 
