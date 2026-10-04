@@ -161,6 +161,8 @@ From glass-evo 0.1.32 with Glass 0.8.63, the screen can show a picture of your o
 
 After the row of looks on the Screen tab stands one more tile, **Picture when nothing plays**. It opens the pictures to choose from: none (the theme shows), each picture on the player, and an upload. The picture is apart from the looks and goes with whichever is chosen. **Darken the picture**, in the Backgrounds section, keeps the clock readable over a bright one, and the glass behind the clock and the date blurs it where blur is on.
 
+![The picture when nothing plays, chosen in the look panel](images/look-picture.png)
+
 The pictures are kept on the player in `glass/backgrounds` on its Internal Storage share: put them there over the network, or upload them from the tile. JPEG, PNG and WebP, at most 32 MB, named with letters, digits, spaces and `. _ ( ) -`. A picture is scaled to cover the screen and cut from its middle.
 
 In a face theme the two keys are `[idle] picture` (a file's name in that folder; empty for none) and `dim` (0 to 0.9, 0.25 unless said).
