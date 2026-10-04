@@ -7,7 +7,7 @@ A Glass remote display is another machine showing a player's meters: a second Ra
 
 | | Standalone | Bundle |
 | --- | --- | --- |
-| Linux (x64, armv8, armv7, and arm for ARMv6) | yes | yes, from glass-evo 0.1.18 |
+| Linux (x64, armv8, armv7) | yes | yes, from glass-evo 0.1.18 |
 | Windows (10 or later, 64 bit) | yes | yes, from glass-evo 0.1.19 |
 | Android (7 or later) | yes | yes, from glass-evo 0.1.20 |
 
@@ -15,7 +15,7 @@ For a device with nothing installed, Anymote can show the same face in any brows
 
 ## Installing the bundle on Linux
 
-Download `glass-evo-<version>-<arch>.tar.gz` for the machine (`x64` for a PC, `armv8` for a 64-bit Raspberry Pi OS, `armv7` for a 32-bit one, `arm` for an ARMv6 board), unpack it and run its installer as the user who will run the display:
+Download `glass-evo-<version>-<arch>.tar.gz` for the machine (`x64` for a PC, `armv8` for a 64-bit Raspberry Pi OS, `armv7` for a 32-bit one), unpack it and run its installer as the user who will run the display:
 
 ```sh
 tar xzf glass-evo-<version>-<arch>.tar.gz
@@ -59,6 +59,18 @@ With the face shown, the remote is laid out as the player's screen is:
 The look is the player's: the remote brings the look chosen on the player's Screen tab, a face theme of the user's included, with the theme, and follows a change of it. The clock tells the remote's own time.
 
 The controls need a touch screen or a mouse on the remote; the clock needs neither. The player needs Glass 0.8.20 or later: an older one does not say whose its screen is, and the first choice then shows the theme alone. Before Glass 0.8.36 the first choice read "what the player's screen shows".
+
+## Upgrading the bundle
+
+A bundle brings itself up to date from its own settings page: the **Version** panel says "glass-evo" with its version and the Glass it is built on, and looks at glass-evo's latest release when asked, a minute after every start and once a day. It follows glass-evo's releases, so it stays the bundle.
+
+| On | From glass-evo | What "upgrade" does |
+| --- | --- | --- |
+| Linux | 0.1.28 | Fetches the release's archive, checks it against the release's checksum, tries the new display, puts it in place of the one that runs (kept beside it as `glass.prev`) and starts again as it. |
+| Windows | 0.1.30 | The same from the release's zip; the display before is kept as `glass.prev.exe`. Tried under Wine, not yet on a Windows machine. |
+| Android | 0.1.31 | The panel links the new release's package; Android's own installer asks and installs it over the app, the settings kept. Not yet tried on a device. |
+
+On Linux and Windows a new version that cannot hold on is given up at its third start for the one before. The Glass Manager's Remotes tab marks a remote for which a later release is out (from Glass 0.8.58). The Glass wiki's [Remotes](https://github.com/foonerd/glass/wiki/Remotes#upgrading-a-remote) page has the whole of it.
 
 ## Taking it out again
 
