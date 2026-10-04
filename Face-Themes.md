@@ -1,6 +1,6 @@
 # Face themes
 
-A face theme sets how glass-evo's own pieces look and read: the bar of controls, the sheet above it, the clock and the date. It is a folder with one text file, `face.txt`, written the way meter themes are: sections of `key = value`. What a theme leaves out keeps the built-in look, and what the user sets in the Glass Manager goes over the theme, key for key.
+A face theme sets how glass-evo's own pieces look and read: the bar of controls, the sheet above it, the clock and the date. It is a folder with one text file, `face.txt`, written the way meter themes are: sections of `key = value`. What a theme leaves out keeps the built-in look, and what the user sets in the Glass Manager goes over the theme, key for key. A meter theme may bring such a file for itself ([below](#a-look-a-meter-theme-brings)).
 
 The format is provisional until the first full preview of glass-evo: names may still move, and this page moves with them. A key a face does not know is passed over, so a theme written for a later glass-evo still draws on an earlier one.
 
@@ -133,6 +133,28 @@ Choosing a look takes it as its author made it; the adjustments start again over
 
 ![The look panel on the Manager's Screen tab](images/look-panel.png)
 
+## A look a meter theme brings
+
+A meter theme may bring a look for the face: a `face.txt` beside its `meters.txt`, written exactly as a face theme is. It needs no installing and no choosing: it comes on show with its theme and goes with it. While that theme is on show, three things lie one over the other, key for key:
+
+1. the look chosen on the Screen tab, or the built-in one where none is chosen;
+2. what the theme on show brings;
+3. what the user adjusted in the Manager.
+
+A theme that sets only its colours leaves the sizes, the clock and everything else as the user has them. A theme that sets every key draws the same on every player, but for what its user adjusted. The file is optional, and a theme without one draws in the chosen look as before. The name and the description in `[theme]` are for the row of looks and mean nothing here.
+
+```
+1280x720_MyDeck/
+  meters.txt
+  face.txt              a look for the face while this theme is on show
+  background.png
+  ...
+```
+
+The Manager's look panel says when the theme on show brings a look of its own, and its likeness is laid as the face lays it (from Glass 0.8.50). The row of looks still shows each look as it comes. What is adjusted and saved there is the user's, and stands over every theme's look.
+
+A meter theme's look is drawn from glass-evo 0.1.26. An earlier glass-evo passes the file over.
+
 ## What the user adjusts over a look
 
 Under the row of looks, a likeness of the player's screen, when nothing plays and while music plays, and beside it a section for each part. A click on a part of the likeness opens its section. Each section says in a line how it stands.
@@ -151,4 +173,4 @@ The clock's Face and its rows are shown where the installed glass-evo draws cloc
 
 ## Where a look shows
 
-A look is the player's. It is drawn on the player's own screen while glass-evo holds it, in the Glass Manager's Face tab and Anymote where they carry the face ([[Choosing-the-Glass-interface]]), and on a remote display that runs the bundle ([[On-a-Remote-Display]]): the remote brings the look with the theme, a face theme of the user's included, and follows a change of it.
+A look is the player's. It is drawn on the player's own screen while glass-evo holds it, in the Glass Manager's Face tab and Anymote where they carry the face ([[Choosing-the-Glass-interface]]), and on a remote display that runs the bundle ([[On-a-Remote-Display]]): the remote brings the look with the theme, a face theme of the user's included, and follows a change of it. A look a meter theme brings lies in the theme's folder and travels with it, so it is drawn wherever the theme is drawn with the face.
