@@ -80,6 +80,7 @@ That is the built-in look written out, every key at the value it has when a them
 | `clock.glass` | 0 to 1 | How much of the glass behind the clock shows, and behind a date standing with it; 0 for no glass. |
 | `clock.tint` | `tint` or `#rrggbb` | The colour of the clock's glass; `tint` is the theme's tint. |
 | `date.show` | `on`, `off` | Whether the date shows when nothing plays. |
+| `weather.show` | `on`, `off` | Whether today's forecast stands under the date, where a place is chosen on the Manager's Screen tab (from 0.1.39). It is set in the date's size, ink and glass. |
 | `date.format` | a pattern | What the date says: `%A %-d %B` is Thursday 1 October, `%a %-d %b %Y` is Thu 1 Oct 2026, `%d/%m/%Y` is 01/10/2026, `%Y-%m-%d` is 2026-10-01. |
 | `date.place` | `top`, `above`, `below` | At the top of the screen on a glass of its own, or above or below the clock on the clock's. With no clock, a date placed with it takes the middle. |
 | `date.ink` | `ink` or `#rrggbb` | The date's own colour. |
@@ -172,6 +173,16 @@ In a face theme the two keys are `[idle] picture` (a file's name in that folder;
 ![Screen off after, and the fade, in the Backgrounds section](images/look-screen-off.png)
 
 Not yet: remote displays and the browser views show the theme when nothing plays.
+
+## The forecast
+
+From glass-evo 0.1.39 with Glass 0.8.72 the idle screen can carry today's forecast for a place of the user's choosing: under the date, or where the date would stand when there is none. Two halves in one line: how it is now (the sky drawn, by day or by night, and the temperature), then the day (its sky, its lowest and its highest). The skies are drawn by the face, as its buttons are: clear, partly cloudy, cloud, fog, drizzle, rain, snow and thunder.
+
+![The idle screen with today's forecast under the date](images/face-forecast.png)
+
+The place is chosen in the look's **Forecast** section on the Manager's Screen tab, with the unit; nothing is asked of anyone before that, and the section says where the data comes from ([Open-Meteo](https://open-meteo.com/), CC BY 4.0). The forecast comes to the face from the player over the channel every display has, so a remote display and the Manager's Face tab show what the screen shows. In a face theme, `[weather] show = off` hides it for that look; the line takes the date's size (`measure.date`), ink, strength and glass.
+
+![The Forecast section of the look panel](images/look-forecast.png)
 
 ## What the user adjusts over a look
 
