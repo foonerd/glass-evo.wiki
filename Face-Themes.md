@@ -167,6 +167,8 @@ The pictures are kept on the player in `glass/backgrounds` on its Internal Stora
 
 In a face theme the two keys are `[idle] picture` (a file's name in that folder; empty for none) and `dim` (0 to 0.9, 0.25 unless said).
 
+**Screen off.** From glass-evo 0.1.35 with Glass 0.8.67, "Screen off after, minutes" in the Backgrounds section turns the screen black after that many minutes with nothing playing and no touch; 0, the default, never. A tap wakes it and does nothing else, and music starting wakes it too. The pixels go dark, which on an OLED is the screen off; a panel's backlight is not touched. In a face theme the key is `[idle] off`, minutes.
+
 Not yet: remote displays and the browser views show the theme when nothing plays.
 
 ## What the user adjusts over a look
