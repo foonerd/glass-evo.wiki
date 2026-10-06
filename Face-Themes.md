@@ -169,6 +169,8 @@ In a face theme the two keys are `[idle] picture` (a file's name in that folder;
 
 **Screen off.** From glass-evo 0.1.35 with Glass 0.8.67, "Screen off after, minutes" in the Backgrounds section turns the screen black after that many minutes with nothing playing and no touch; 0, the default, never. A tap wakes it and does nothing else, and music starting wakes it too. The pixels go dark, which on an OLED is the screen off; a panel's backlight is not touched. It goes black and comes back over a fade, "Over, milliseconds": 500 unless said, 0 for at once, up to 120000 (from glass-evo 0.1.36 with Glass 0.8.68). In a face theme the keys are `[idle] off`, minutes, and `fade`, milliseconds.
 
+![Screen off after, and the fade, in the Backgrounds section](images/look-screen-off.png)
+
 Not yet: remote displays and the browser views show the theme when nothing plays.
 
 ## What the user adjusts over a look
