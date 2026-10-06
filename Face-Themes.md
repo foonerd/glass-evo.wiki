@@ -81,6 +81,10 @@ That is the built-in look written out, every key at the value it has when a them
 | `clock.tint` | `tint` or `#rrggbb` | The colour of the clock's glass; `tint` is the theme's tint. |
 | `date.show` | `on`, `off` | Whether the date shows when nothing plays. |
 | `weather.show` | `on`, `off` | Whether today's forecast stands under the date, where a place is chosen on the Manager's Screen tab (from 0.1.39). It is set in the date's size, ink and glass. |
+| `clock.place`, `date.place`, `weather.place` | cells of the grid | From 0.1.40: the cells an element occupies on the idle screen's grid, rows then columns, each a name or a range: `middle left-right` the middle row, `middle-bottom centre-right` four cells, `top-bottom left-right` all nine. Empty: as before the grid (the clock in the middle of what is left; the date by its three words `top`, `above`, `below`, which stay; the forecast under the date wherever the date is). |
+| `clock.align`, `date.align`, `weather.align` | `left`, `centre`, `right` and `top`, `middle`, `bottom` | Where the element stands inside the cells it occupies; the middle unless said. |
+| `measure.weather` | units | The forecast's own height; empty, the date's. |
+| `idle.split.columns`, `idle.split.rows` | three shares | The grid's split: the columns' shares of the width, left to right, and the rows' of the height above the bar, top to bottom, in percent or any measure (`1 1 1`, `50 25 25`); equal thirds unless said, none under a twentieth. |
 | `date.format` | a pattern | What the date says: `%A %-d %B` is Thursday 1 October, `%a %-d %b %Y` is Thu 1 Oct 2026, `%d/%m/%Y` is 01/10/2026, `%Y-%m-%d` is 2026-10-01. |
 | `date.place` | `top`, `above`, `below` | At the top of the screen on a glass of its own, or above or below the clock on the clock's. With no clock, a date placed with it takes the middle. |
 | `date.ink` | `ink` or `#rrggbb` | The date's own colour. |
@@ -173,6 +177,16 @@ In a face theme the two keys are `[idle] picture` (a file's name in that folder;
 ![Screen off after, and the fade, in the Backgrounds section](images/look-screen-off.png)
 
 Not yet: remote displays and the browser views show the theme when nothing plays.
+
+## The grid
+
+From glass-evo 0.1.40 with Glass 0.8.73 the idle screen is a grid of nine cells above the bar: three rows, `top`, `middle` and `bottom`, by three columns, `left`, `centre` and `right`, equal thirds unless the look moves the split. The clock, the date and the forecast can each be placed on it: an element occupies one cell or a block of neighbouring cells (`place`), stands inside what it occupies where `align` says (left, centre or right, and top, middle or bottom), and is set at its own size or the largest that fits its cells. Elements on the same cells with the same alignment stand one under the other on one glass. An element with no place stands as before: nothing a look already says moves.
+
+A flip clock across the middle row is `clock.place = middle left-right`; a dial on the lower right four cells is `clock.place = middle-bottom centre-right`. On the Manager's Screen tab each of Clock, Date and Forecast has "On the grid": press one cell, then another for the block between them, and "Inside its cells" for where it stands; the Grid section has the split; the likeness draws it all.
+
+![A flip clock across the middle row, the date across the top row, the forecast across the bottom](images/face-grid.png)
+
+![The Clock section with the grid's cells, and the likeness](images/look-grid.png)
 
 ## The forecast
 
