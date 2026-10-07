@@ -81,7 +81,9 @@ That is the built-in look written out, every key at the value it has when a them
 | `clock.tint` | `tint` or `#rrggbb` | The colour of the clock's glass; `tint` is the theme's tint. |
 | `date.show` | `on`, `off` | Whether the date shows when nothing plays. |
 | `date.format` | a pattern | What the date says: `%A %-d %B` is Thursday 1 October, `%a %-d %b %Y` is Thu 1 Oct 2026, `%d/%m/%Y` is 01/10/2026, `%Y-%m-%d` is 2026-10-01. |
-| `date.place` | `top`, `above`, `below` | At the top of the screen on a glass of its own, or above or below the clock on the clock's. With no clock, a date placed with it takes the middle. |
+| `date.place` | `top`, `above`, `below`, or cells of the grid | At the top of the screen on a glass of its own, or above or below the clock on the clock's. With no clock, a date placed with it takes the middle. From 0.1.42, cells of the grid as `clock.place` names them: the date then stands in those cells, and a clock and a date on the same cells with the same alignment stand one under the other on one glass, the clock first. |
+| `date.align` | `left`, `centre`, `right` and `top`, `middle`, `bottom` | From 0.1.42: where the date stands inside the cells it occupies; the middle unless said. |
+| `date.margin` | units | From 0.1.42: the room between the date's glass and the sides of its cells, in units of a 720th of the picture's height; 20 unless said. |
 | `clock.place` | cells of the grid | From 0.1.40: the cells the clock occupies on the idle screen's grid, three rows by three columns in equal thirds above the bar, rows then columns, each a name or a range: `middle left-right` is the middle row, `middle-bottom centre-right` four cells, `top-bottom left-right` all nine. Empty: as before the grid, in the middle of what the date and the bar leave. |
 | `clock.align` | `left`, `centre`, `right` and `top`, `middle`, `bottom` | Where the clock stands inside the cells it occupies; the middle unless said. |
 | `clock.margin` | units | The room between the clock's glass and the sides of its cells it is aligned to, in units of a 720th of the picture's height; 20 unless said, 0 for the corner. |
@@ -176,13 +178,19 @@ In a face theme the two keys are `[idle] picture` (a file's name in that folder;
 
 Not yet: remote displays and the browser views show the theme when nothing plays.
 
-## The clock on the grid
+## The clock and the date on the grid
 
 From glass-evo 0.1.40 with Glass 0.8.75 the idle screen has a grid of nine cells above the bar, three rows by three columns in equal thirds: `top`, `middle`, `bottom` by `left`, `centre`, `right`. The clock can occupy one cell or a block of neighbouring cells (`clock.place`), stand inside what it occupies where `clock.align` says, and keep `clock.margin` from the sides it is aligned to. A size the look comes with is fitted to the cells; a size the user set is kept and runs over them where it is larger: from 0.1.41, over the side it is aligned to, its far edge the margin from the cells' far side, so that `top` always moves a large clock up and `left` always left; in the middle, over both sides alike. A clock with no place stands as before, and a date placed above or below a clock that is on the grid has the middle to itself.
 
 A flip clock across the middle row is `clock.place = middle left-right`; a dial in the lower right four cells is `clock.place = middle-bottom centre-right`. On the Manager's Screen tab the Clock section has the cells to press, the alignment and the margin, and the likeness draws it as the screen does.
 
+From 0.1.42 with Glass 0.8.77 the date stands on the grid the same way: `date.place` takes cells beside its three words, `date.align` is where it stands inside them and `date.margin` its room from their sides. A size the look comes with is fitted to the cells; a size the user set is kept and runs over them, past the side it is aligned to, as the clock does. The clock and the date on the same cells with the same alignment share one glass, the clock above the date, each against the side the block is aligned to; the date is set first and the clock takes what it leaves of the cells' height. A date with one of its three words stands as before, and leaves a clock that is on the grid its cells. The date across the top row over a flip clock across the middle row is `date.place = top left-right` with `clock.place = middle left-right`.
+
+From 0.1.43 with Glass 0.8.78 every piece of the Manager's likeness is drawn by glass-evo's own browser module: a drawn clock face as before, and now the date and a clock in type too, set in the look's bold font brought from the player, so the likeness shows the screen's own shapes and widths.
+
 ![The clock on the grid, as the Face tab shows it](images/face-clock-grid.png)
+
+![The date across the top row and a flip clock across the middle row, as the Face tab shows them](images/face-date-grid.png)
 
 ## What the user adjusts over a look
 
