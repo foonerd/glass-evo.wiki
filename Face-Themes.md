@@ -82,6 +82,9 @@ That is the built-in look written out, every key at the value it has when a them
 | `date.show` | `on`, `off` | Whether the date shows when nothing plays. |
 | `date.format` | a pattern | What the date says: `%A %-d %B` is Thursday 1 October, `%a %-d %b %Y` is Thu 1 Oct 2026, `%d/%m/%Y` is 01/10/2026, `%Y-%m-%d` is 2026-10-01. |
 | `date.place` | `top`, `above`, `below` | At the top of the screen on a glass of its own, or above or below the clock on the clock's. With no clock, a date placed with it takes the middle. |
+| `clock.place` | cells of the grid | From 0.1.40: the cells the clock occupies on the idle screen's grid, three rows by three columns in equal thirds above the bar, rows then columns, each a name or a range: `middle left-right` is the middle row, `middle-bottom centre-right` four cells, `top-bottom left-right` all nine. Empty: as before the grid, in the middle of what the date and the bar leave. |
+| `clock.align` | `left`, `centre`, `right` and `top`, `middle`, `bottom` | Where the clock stands inside the cells it occupies; the middle unless said. |
+| `clock.margin` | units | The room between the clock's glass and the sides of its cells it is aligned to, in units of a 720th of the picture's height; 20 unless said, 0 for the corner. |
 | `date.ink` | `ink` or `#rrggbb` | The date's own colour. |
 | `date.opacity` | 0.1 to 1 | The date's opacity. |
 | `clock.face` | `type`, `seven`, `sixteen`, `flip`, `dial` | From 0.1.15: the clock set in the theme's type, or drawn: in seven or sixteen segments, on cards that fall, or with hands over a dial. A drawn face is as high as `measure.clock`, a dial twice that. |
@@ -172,6 +175,14 @@ In a face theme the two keys are `[idle] picture` (a file's name in that folder;
 ![Screen off after, and the fade, in the Backgrounds section](images/look-screen-off.png)
 
 Not yet: remote displays and the browser views show the theme when nothing plays.
+
+## The clock on the grid
+
+From glass-evo 0.1.40 with Glass 0.8.75 the idle screen has a grid of nine cells above the bar, three rows by three columns in equal thirds: `top`, `middle`, `bottom` by `left`, `centre`, `right`. The clock can occupy one cell or a block of neighbouring cells (`clock.place`), stand inside what it occupies where `clock.align` says, and keep `clock.margin` from the sides it is aligned to. A size the look comes with is fitted to the cells; a size the user set is kept and runs over them where it is larger. A clock with no place stands as before, and a date placed above or below a clock that is on the grid has the middle to itself.
+
+A flip clock across the middle row is `clock.place = middle left-right`; a dial in the lower right four cells is `clock.place = middle-bottom centre-right`. On the Manager's Screen tab the Clock section has the cells to press, the alignment and the margin, and the likeness draws it as the screen does.
+
+![The clock on the grid, as the Face tab shows it](images/face-clock-grid.png)
 
 ## What the user adjusts over a look
 
