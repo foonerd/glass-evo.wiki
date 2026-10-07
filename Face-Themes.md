@@ -90,6 +90,7 @@ That is the built-in look written out, every key at the value it has when a them
 | `weather.show` | `on`, `off` | From 0.1.44: whether today's forecast shows, where the player holds one for a place chosen on the Manager's Screen tab. |
 | `weather.span` | `today`, `hours2`, `hours3`, `hours4`, `hours6`, `week` | From 0.1.45: what the forecast shows: today as a line, the next 24 hours every 2, 3, 4 or 6 hours as columns, or the week as seven columns. `today` unless said. |
 | `weather.heat`, `weather.cold`, `weather.warm`, `weather.heat.days`, `weather.heat.date` | `on`/`off`, colours | From 0.1.50: the heatmap, numbers only: every temperature the forecast shows in the colour of its degree, from `cold` at -10 °C (`#3b8bff` unless said) through the forecast's own ink at 12 to `warm` at 30 (`#ff4b2b` unless said), straight between and held beyond, a Fahrenheit reading converted. `heat.days` colours the week's lows and highs too; `heat.date` sets the date in the colour of the temperature now, its own ink the middle of the scale. Every switch off unless said. |
+| `weather.motion`, `weather.thunder`, `weather.colour` | `on`, `off` | From 0.1.51: the skies move, each its own small motion at its own pace (rain and snow fall, the sun's rays turn, clouds sway, a star winks beside the moon, heat haze shimmers from 30 °C), the same frame on every screen; `on` unless said, and off every sky stands still and the screen refreshes as it does without a forecast. `thunder` is the flashes, the bolt and the cloud lit for a tenth of a second every eight to twenty seconds; `off` unless said. `colour` is the skies in colour, a yellow sun and a red one when scorching, a pale moon, greys for cloud and fog, blues for drizzle and rain, white snow, the storm dark with a yellow bolt, heavy weather murkier; `on` unless said, and off every sky is in the forecast's ink. |
 | `weather.place` | cells of the grid | From 0.1.44: the cells the forecast occupies, as `clock.place` names them; `bottom left-right` unless said. The forecast stands on the grid and only: empty hides it. |
 | `weather.align` | `left`, `centre`, `right` and `top`, `middle`, `bottom` | From 0.1.44: where the forecast stands inside its cells; the middle unless said. |
 | `weather.margin` | units | From 0.1.44: the room between the forecast's glass and the sides of its cells, in units of a 720th of the picture's height; 20 unless said. |
@@ -184,7 +185,11 @@ In a face theme the two keys are `[idle] picture` (a file's name in that folder;
 
 ![Screen off after, and the fade, in the Backgrounds section](images/look-screen-off.png)
 
-Not yet: remote displays and the browser views show the theme when nothing plays.
+**When the player stops.** From glass-evo 0.1.53 with Glass 0.8.88, "When the player stops" in the Backgrounds section says when the idle screen comes: "The clock at once" (as before, unless the look says) or "After the persist period". With the second, while the plugin keeps the display after a pause or a stop (its own "Keep Display Active After Pause/Stop", with its countdown where that is chosen), the theme stays, and the clock, the date, the forecast and the picture come when that period ends. In a face theme the key is `[idle] wait`, `none` or `persist`. The five seconds the face allows a stop between two tracks are unchanged.
+
+![When the player stops, in the Backgrounds section](images/look-idle-wait.png)
+
+From glass-evo 0.1.52 with Glass 0.8.87 the Face tab, Anymote and the remote displays show the picture when nothing plays too, behind the clock as the player's screen does: a browser view asks the page for it as it asks for album art, a remote brings it beside the faces it syncs. Before that they showed the theme. The look panel's likeness paints it as its own backdrop.
 
 ## The clock and the date on the grid
 
@@ -217,6 +222,10 @@ From 0.1.45 with Glass 0.8.81 the forecast has a span, `weather.span`. Today (0.
 From 0.1.50 with Glass 0.8.85 the forecast has a **heatmap**, `weather.heat`: every temperature it shows set in the colour of its degree, and nothing else, from `weather.cold` at -10 °C, through the forecast's own ink at 12 °C, to `weather.warm` at 30 °C, straight between the stops and held beyond them; a reading in Fahrenheit is converted. `weather.heat.days` colours the week's lows and highs as well, each its own. `weather.heat.date` sets the date in the colour of the temperature now, with the date's own ink in the middle of the scale: the one place a piece follows another, by the user's switch, and only while the player holds a reading. Every switch is off unless the look says.
 
 ![The heatmap on the hours and the week, as the likeness shows it](images/look-forecast-heat.png)
+
+From 0.1.51 with Glass 0.8.86 the **skies move**, `weather.motion`: each keeps its shape and gains one small motion at its own pace, rain and drizzle fall, snow drifts with a sway, the sun's rays turn, a star winks beside the moon, clouds and fog sway, heat haze shimmers under the sun from 30 °C, and thunder's cloud darkens with the bolt under it. A moving sky is a cycle of frames rastered once; the wall clock picks the frame, so every screen and the likeness show the same frame at the same moment, and the display redraws only when a frame changes. Off, every sky stands still and the screen refreshes as it does without a forecast. `weather.thunder` is the flashes, off unless said: a flash in a dark room is the one motion that can startle. `weather.colour` is the skies in colour, on unless said; off, every sky is in the forecast's ink, as before 0.1.51. Heavy weather (heavy rain or snow, violent showers, by the reading's code) is murkier with more falling, in colour or in the ink.
+
+![The three switches in the Forecast section, and the week's skies in colour in the likeness](images/look-forecast-skies.png)
 
 ## What the user adjusts over a look
 
