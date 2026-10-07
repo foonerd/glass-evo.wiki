@@ -2,7 +2,7 @@
 
 The Glass interface: a face for Volumio players, drawn by Glass's engine on the player's own screen, with no browser on the device. Part of the [evo framework](https://evoframework.org) family.
 
-It is a preview. The Glass Manager gets it and hands the player's screen to it, the Manager's Face tab and Anymote show it in a browser, and its releases carry a bundle that puts it on Glass's remote displays. Browse, the queue and search are still to come.
+Its first full release is 0.2.0, with Glass 0.9.0 (7 October 2026). The Glass Manager gets it and hands the player's screen to it, the Manager's Face tab and Anymote show it in a browser, and its releases carry a bundle that puts it on Glass's remote displays. Browse, the queue and search are still to come.
 
 ## What it is
 

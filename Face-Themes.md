@@ -2,7 +2,7 @@
 
 A face theme sets how glass-evo's own pieces look and read: the bar of controls, the sheet above it, the clock and the date. It is a folder with one text file, `face.txt`, written the way meter themes are: sections of `key = value`. What a theme leaves out keeps the built-in look, and what the user sets in the Glass Manager goes over the theme, key for key. A meter theme may bring such a file for itself ([below](#a-look-a-meter-theme-brings)).
 
-The format is provisional until the first full preview of glass-evo: names may still move, and this page moves with them. A key a face does not know is passed over, so a theme written for a later glass-evo still draws on an earlier one.
+The format stands from glass-evo 0.2.0: a key keeps its name and its meaning, and one added later is documented here with the version it came in. A key a face does not know is passed over, so a theme written for a later glass-evo still draws on an earlier one.
 
 ## A theme, whole
 
