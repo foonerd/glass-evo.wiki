@@ -88,6 +88,7 @@ That is the built-in look written out, every key at the value it has when a them
 | `clock.align` | `left`, `centre`, `right` and `top`, `middle`, `bottom` | Where the clock stands inside the cells it occupies; the middle unless said. |
 | `clock.margin` | units | The room between the clock's glass and the sides of its cells it is aligned to, in units of a 720th of the picture's height; 20 unless said, 0 for the corner. |
 | `weather.show` | `on`, `off` | From 0.1.44: whether today's forecast shows, where the player holds one for a place chosen on the Manager's Screen tab. |
+| `weather.span` | `today`, `hours2`, `hours3`, `hours4`, `hours6`, `week` | From 0.1.45: what the forecast shows: today as a line, the next 24 hours every 2, 3, 4 or 6 hours as columns, or the week as seven columns. `today` unless said. |
 | `weather.place` | cells of the grid | From 0.1.44: the cells the forecast occupies, as `clock.place` names them; `bottom left-right` unless said. The forecast stands on the grid and only: empty hides it. |
 | `weather.align` | `left`, `centre`, `right` and `top`, `middle`, `bottom` | From 0.1.44: where the forecast stands inside its cells; the middle unless said. |
 | `weather.margin` | units | From 0.1.44: the room between the forecast's glass and the sides of its cells, in units of a 720th of the picture's height; 20 unless said. |
@@ -205,6 +206,12 @@ From glass-evo 0.1.44 with Glass 0.8.80 the idle screen can show today's forecas
 The forecast stands on the grid and only, as the clock and the date do: `weather.place` names its cells (the bottom row across the three columns unless said), `weather.align` where it stands inside them, `weather.margin` its room from their sides. A size the look comes with is fitted to the cells; a size the user set is kept and runs over them, past the side it is aligned to. On the same cells as the clock or the date, aligned the same, it shares their glass, in the order clock, date, forecast. It has its own size, ink, opacity, glass and tint (`measure.weather`, `weather.ink`, `weather.opacity`, `weather.glass`, `weather.tint`), the theme's ink and tint unless said, as the clock's and the date's are; from 0.1.47 none of them is linked to another piece. The Manager's likeness draws it through glass-evo's own module from the player's reading.
 
 ![The forecast across the bottom row, as the Face tab shows it](images/face-forecast-grid.png)
+
+From 0.1.45 with Glass 0.8.81 the forecast has a span, `weather.span`. Today (0.1.49) is a line: a sky and the temperature now with NOW under it, a sky and the day's lowest and highest with MIN and MAX under them; the numbers are set at the forecast's size, the skies five thirds of it, the captions three eighths, drawn a little up into the numbers' descent. The next 24 hours, every 2, 3, 4 or 6 hours, and the week stand as columns in the forecast's cells, each its hour (in the clock's twelve or twenty-four) or its weekday, its sky by day or by night, and its temperature or its low and high; the skies at the forecast's size, the figures a little over a half of it, the labels two fifths, half a sky between columns. The hours and the days come with the player's reading. A size the look comes with is fitted to the cells; a size the user set is kept and runs over them, for the columns as for the line.
+
+![Today's line with NOW, MIN and MAX under the figures, as the likeness shows it](images/look-forecast-today.png)
+
+![The next 24 hours every two hours as twelve columns across the bottom row, as the Face tab shows it](images/face-forecast-hours.png)
 
 ## What the user adjusts over a look
 
