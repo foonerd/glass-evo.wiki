@@ -89,6 +89,7 @@ That is the built-in look written out, every key at the value it has when a them
 | `clock.margin` | units | The room between the clock's glass and the sides of its cells it is aligned to, in units of a 720th of the picture's height; 20 unless said, 0 for the corner. |
 | `weather.show` | `on`, `off` | From 0.1.44: whether today's forecast shows, where the player holds one for a place chosen on the Manager's Screen tab. |
 | `weather.span` | `today`, `hours2`, `hours3`, `hours4`, `hours6`, `week` | From 0.1.45: what the forecast shows: today as a line, the next 24 hours every 2, 3, 4 or 6 hours as columns, or the week as seven columns. `today` unless said. |
+| `weather.heat`, `weather.cold`, `weather.warm`, `weather.heat.days`, `weather.heat.date` | `on`/`off`, colours | From 0.1.50: the heatmap, numbers only: every temperature the forecast shows in the colour of its degree, from `cold` at -10 °C (`#3b8bff` unless said) through the forecast's own ink at 12 to `warm` at 30 (`#ff4b2b` unless said), straight between and held beyond, a Fahrenheit reading converted. `heat.days` colours the week's lows and highs too; `heat.date` sets the date in the colour of the temperature now, its own ink the middle of the scale. Every switch off unless said. |
 | `weather.place` | cells of the grid | From 0.1.44: the cells the forecast occupies, as `clock.place` names them; `bottom left-right` unless said. The forecast stands on the grid and only: empty hides it. |
 | `weather.align` | `left`, `centre`, `right` and `top`, `middle`, `bottom` | From 0.1.44: where the forecast stands inside its cells; the middle unless said. |
 | `weather.margin` | units | From 0.1.44: the room between the forecast's glass and the sides of its cells, in units of a 720th of the picture's height; 20 unless said. |
@@ -212,6 +213,10 @@ From 0.1.45 with Glass 0.8.81 the forecast has a span, `weather.span`. Today (0.
 ![Today's line with NOW, MIN and MAX under the figures, as the likeness shows it](images/look-forecast-today.png)
 
 ![The next 24 hours every two hours as twelve columns across the bottom row, as the Face tab shows it](images/face-forecast-hours.png)
+
+From 0.1.50 with Glass 0.8.85 the forecast has a **heatmap**, `weather.heat`: every temperature it shows set in the colour of its degree, and nothing else, from `weather.cold` at -10 °C, through the forecast's own ink at 12 °C, to `weather.warm` at 30 °C, straight between the stops and held beyond them; a reading in Fahrenheit is converted. `weather.heat.days` colours the week's lows and highs as well, each its own. `weather.heat.date` sets the date in the colour of the temperature now, with the date's own ink in the middle of the scale: the one place a piece follows another, by the user's switch, and only while the player holds a reading. Every switch is off unless the look says.
+
+![The heatmap on the hours and the week, as the likeness shows it](images/look-forecast-heat.png)
 
 ## What the user adjusts over a look
 
