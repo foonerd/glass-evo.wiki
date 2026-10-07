@@ -72,6 +72,7 @@ That is the built-in look written out, every key at the value it has when a them
 | `glass.hairline` | 0 to 1 | The line along a glass's inner edge. |
 | `glass.frost` | `auto`, `on`, `off` | Whether what lies under the glass is frosted while the theme moves. `auto` follows the board: on where a frame has room for it, off on the small ones. |
 | `buttons.ink` | `ink` or `#rrggbb` | The icons' own colour; `ink` is the theme's ink. |
+| `buttons.glass`, `buttons.tint` | 0 to 1 or `bar`; a colour or `tint` | From 0.1.54: the buttons' own background: how solid the bar's glass is, or `bar` (unless said) for the look's `glass.bar`; the bar's and the More sheet's colour, or `tint` (unless said) for the look's tint. |
 | `buttons.opacity` | 0.1 to 1 | The icons' opacity. |
 | `clock.show` | `on`, `off` | Whether there is a clock when nothing plays. |
 | `clock.format` | a pattern | What the clock says: `%H:%M` is 13:05, `%H:%M:%S` adds the seconds, `%-I:%M %p` is 1:05 PM. |
@@ -188,6 +189,10 @@ In a face theme the two keys are `[idle] picture` (a file's name in that folder;
 **When the player stops.** From glass-evo 0.1.53 with Glass 0.8.88, "When the player stops" in the Backgrounds section says when the idle screen comes: "The clock at once" (as before, unless the look says) or "After the persist period". With the second, while the plugin keeps the display after a pause or a stop (its own "Keep Display Active After Pause/Stop", with its countdown where that is chosen), the theme stays, and the clock, the date, the forecast and the picture come when that period ends. In a face theme the key is `[idle] wait`, `none` or `persist`. The five seconds the face allows a stop between two tracks are unchanged.
 
 ![When the player stops, in the Backgrounds section](images/look-idle-wait.png)
+
+**The buttons' own background.** From glass-evo 0.1.54 with Glass 0.8.90 the Buttons section has, behind More, Background and Background colour as the clock, the date and the forecast have theirs: how solid the bar's glass is, as the Backgrounds section's "How solid" unless moved, and the bar's and the More sheet's colour, the look's unless said. In a face theme the keys are `[buttons] glass` (0 to 1, or `bar`) and `[buttons] tint` (a colour, or `tint`).
+
+![The Buttons section with its More open: Colour, Strength, Background and Background colour](images/look-buttons-background.png)
 
 From glass-evo 0.1.52 with Glass 0.8.87 the Face tab, Anymote and the remote displays show the picture when nothing plays too, behind the clock as the player's screen does: a browser view asks the page for it as it asks for album art, a remote brings it beside the faces it syncs. Before that they showed the theme. The look panel's likeness paints it as its own backdrop.
 
