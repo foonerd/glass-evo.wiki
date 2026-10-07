@@ -87,6 +87,12 @@ That is the built-in look written out, every key at the value it has when a them
 | `clock.place` | cells of the grid | From 0.1.40: the cells the clock occupies on the idle screen's grid, three rows by three columns in equal thirds above the bar, rows then columns, each a name or a range: `middle left-right` is the middle row, `middle-bottom centre-right` four cells, `top-bottom left-right` all nine. Empty: as before the grid, in the middle of what the date and the bar leave. |
 | `clock.align` | `left`, `centre`, `right` and `top`, `middle`, `bottom` | Where the clock stands inside the cells it occupies; the middle unless said. |
 | `clock.margin` | units | The room between the clock's glass and the sides of its cells it is aligned to, in units of a 720th of the picture's height; 20 unless said, 0 for the corner. |
+| `weather.show` | `on`, `off` | From 0.1.44: whether today's forecast shows, where the player holds one for a place chosen on the Manager's Screen tab. |
+| `weather.place` | cells of the grid | From 0.1.44: the cells the forecast occupies, as `clock.place` names them; `bottom left-right` unless said. The forecast stands on the grid and only: empty hides it. |
+| `weather.align` | `left`, `centre`, `right` and `top`, `middle`, `bottom` | From 0.1.44: where the forecast stands inside its cells; the middle unless said. |
+| `weather.margin` | units | From 0.1.44: the room between the forecast's glass and the sides of its cells, in units of a 720th of the picture's height; 20 unless said. |
+| `weather.ink`, `weather.opacity`, `weather.glass`, `weather.tint` | as the date's | From 0.1.44: the forecast's own colour, opacity, glass and tint, each the date's unless said: `ink` and `tint` for the date's, `date` for its opacity or glass, or a value of its own. |
+| `measure.weather` | units | From 0.1.44: the forecast's height, in units of a 720th of the picture's height; 40 unless said. |
 | `date.ink` | `ink` or `#rrggbb` | The date's own colour. |
 | `date.opacity` | 0.1 to 1 | The date's opacity. |
 | `clock.face` | `type`, `seven`, `sixteen`, `flip`, `dial` | From 0.1.15: the clock set in the theme's type, or drawn: in seven or sixteen segments, on cards that fall, or with hands over a dial. A drawn face is as high as `measure.clock`, a dial twice that. |
@@ -191,6 +197,14 @@ From 0.1.43 with Glass 0.8.78 every piece of the Manager's likeness is drawn by 
 ![The clock on the grid, as the Face tab shows it](images/face-clock-grid.png)
 
 ![The date across the top row and a flip clock across the middle row, as the Face tab shows them](images/face-date-grid.png)
+
+## The forecast
+
+From glass-evo 0.1.44 with Glass 0.8.80 the idle screen can show today's forecast for a place the user chooses on the Manager's Screen tab: a sky, the temperature now, then a sky, the day's lowest and highest, the skies drawn by the face itself as shapes, by day and by night (sun, moon, cloud, fog, drizzle, rain, snow, thunder). The data is Open-Meteo's, fetched by the Manager every half hour once a place is set; the face shows nothing until then.
+
+The forecast stands on the grid and only, as the clock and the date do: `weather.place` names its cells (the bottom row across the three columns unless said), `weather.align` where it stands inside them, `weather.margin` its room from their sides. A size the look comes with is fitted to the cells; a size the user set is kept and runs over them, past the side it is aligned to. On the same cells as the clock or the date, aligned the same, it shares their glass, in the order clock, date, forecast. Its size, ink, opacity, glass and tint are the date's unless the look says otherwise (`measure.weather`, `weather.ink`, `weather.opacity`, `weather.glass`, `weather.tint`). The Manager's likeness draws it through glass-evo's own module from the player's reading.
+
+![The forecast across the bottom row, as the Face tab shows it](images/face-forecast-grid.png)
 
 ## What the user adjusts over a look
 
