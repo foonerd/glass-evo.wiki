@@ -1,6 +1,6 @@
 # Choosing the Glass interface
 
-The Glass interface is a choice, never a default: the kiosk stays the player's interface until the screen is handed to glass-evo, and comes back when it is given back. It is a preview: verified on a Raspberry Pi 5 with a DSI screen and the Touch Display plugin, and on an x86 player; other screens are untried.
+The Glass interface is a choice, never a default: the kiosk stays the player's interface until the screen is handed to glass-evo, and comes back when it is given back. Its first full release is 0.2.0 with Glass 0.9.0: verified on a Raspberry Pi 5 with a DSI screen and the Touch Display plugin, and on an x86 player; other screens are untried.
 
 Three things are chosen, each by itself, all in the Glass Manager (`http://<player>.local:5582/`):
 
