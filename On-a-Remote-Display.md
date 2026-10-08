@@ -62,7 +62,9 @@ The controls need a touch screen or a mouse on the remote; the clock needs neith
 
 ## Upgrading the bundle
 
-A bundle brings itself up to date from its own settings page: the **Version** panel says "glass-evo" with its version and the Glass it is built on, and looks at glass-evo's latest release when asked, a minute after every start and once a day. It follows glass-evo's releases, so it stays the bundle.
+A bundle brings itself up to date from its own settings page: the **Version** panel says "glass-evo" with its version and the Glass it is built on, and looks at glass-evo's latest release when asked, a minute after every start and once a day. It follows glass-evo's releases, so it stays the bundle. From 0.2.5 the panel has **Offer test releases**, the same switch as the player's System tab and the standalone remote's: on, the bundle is offered the newest of glass-evo's last ten releases, a test release among them and said so beside its version, as soon as it is published; off, as it is unless said, the latest release only. The switch is applied with the other settings and kept in the remote's configuration.
+
+<p align="center"><img src="images/bundle-version.png" width="720" alt="The bundle's Version panel with Offer test releases on"></p>
 
 | On | From glass-evo | What "upgrade" does |
 | --- | --- | --- |
