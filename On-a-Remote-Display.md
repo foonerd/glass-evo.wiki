@@ -74,6 +74,10 @@ A bundle brings itself up to date from its own settings page: the **Version** pa
 
 On Linux and Windows a new version that cannot hold on is given up at its third start for the one before. The Glass Manager's Remotes tab marks a remote for which a later release is out (from Glass 0.8.58). The Glass wiki's [Remotes](https://github.com/foonerd/glass/wiki/Remotes#upgrading-a-remote) page has the whole of it.
 
+## What is blocked
+
+The bundle's page has the same **Connection** panel as the standalone remote's, from glass-evo 0.2.6 on Glass 0.9.10: each path to the player tried from the remote's side, the frames path judged from both ends by a probe the player sends on request, and the firewall rules for this remote printed in the terms a firewall takes. The Glass wiki's Remotes page has the rows and their words; they are the same here.
+
 ## Taking it out again
 
 Installing the standalone over the bundle puts the standalone back, with the settings kept. To remove the display altogether: `remote/linux/uninstall.sh` on Linux and `remote\windows\uninstall.ps1` on Windows, each from the unpacked archive (`--purge` and `-Purge` remove the settings and the cache as well); on Android, uninstall **Glass Remote**.
