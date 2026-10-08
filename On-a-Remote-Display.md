@@ -76,7 +76,7 @@ On Linux and Windows a new version that cannot hold on is given up at its third 
 
 ## What is blocked
 
-The bundle's page has the same **Connection** panel as the standalone remote's, from glass-evo 0.2.6 on Glass 0.9.10: each path to the player tried from the remote's side, the frames path judged from both ends by a probe the player sends on request, and the firewall rules for this remote printed in the terms a firewall takes. From glass-evo 0.2.7 on Glass 0.9.13 it has the standalone's **Assets**, **Prerequisites** and **Report** panels too, the stickers on the Connection rows with them, and a report from the bundle opens its GitHub issue at glass-evo's repository. The Glass wiki's Remotes page has the rows and their words; they are the same here.
+The bundle's page has the same **Connection** panel as the standalone remote's, from glass-evo 0.2.6 on Glass 0.9.10: each path to the player tried from the remote's side, the frames path judged from both ends by a probe the player sends on request, and the firewall rules for this remote printed in the terms a firewall takes. From glass-evo 0.2.7 on Glass 0.9.13 it has the standalone's **Assets**, **Prerequisites** and **Report** panels too, the stickers on the Connection rows with them, and a report from the bundle opens its GitHub issue at glass-evo's repository. From glass-evo 0.2.8 on Glass 0.9.14 the Assets rows carry stickers, missing in red, and a file the display does without is marked optional. The Glass wiki's Remotes page has the rows and their words; they are the same here.
 
 ## Taking it out again
 
