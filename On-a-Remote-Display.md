@@ -72,7 +72,7 @@ A bundle brings itself up to date from its own settings page: the **Version** pa
 | Windows | 0.1.30 | The same from the release's zip; the display before is kept as `glass.prev.exe`. Tried under Wine, not yet on a Windows machine. |
 | Android | 0.1.31 | The panel links the new release's package; Android's own installer asks and installs it over the app, the settings kept. Not yet tried on a device. |
 
-On Linux and Windows a new version that cannot hold on is given up at its third start for the one before. The Glass Manager's Remotes tab marks a remote for which a later release is out (from Glass 0.8.58). The Glass wiki's [Remotes](https://github.com/foonerd/glass/wiki/Remotes#upgrading-a-remote) page has the whole of it.
+On Linux and Windows a new version that cannot hold on is given up at its third start for the one before. The Glass Manager's Remotes tab marks a remote for which a later release is out (from Glass 0.8.58). From 0.2.30 on Glass 0.9.30 the bundle looks for its release on the player first and on GitHub second: the player's Manager keeps archives for remotes under "Install from a file" on its System tab, glass-evo's among them, and the bundle takes the newer of the two, held to the signature inside the archive, so a bundle that cannot reach GitHub upgrades from its player; the panel says when the release offered is from the player's shelf. The Glass wiki's [Remotes](https://github.com/foonerd/glass/wiki/Remotes#upgrading-a-remote) page has the whole of it.
 
 ## What is blocked
 
