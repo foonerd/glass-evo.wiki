@@ -1,6 +1,6 @@
 # glass-evo
 
-This wiki describes glass-evo 0.10.18 with Glass 0.10.18, the latest releases. What changed and when is in the [changelog](https://github.com/foonerd/glass-evo/blob/main/CHANGELOG.md).
+This wiki describes glass-evo 0.10.19 with Glass 0.10.19, the latest releases. What changed and when is in the [changelog](https://github.com/foonerd/glass-evo/blob/main/CHANGELOG.md).
 
 The Glass interface: a face for Volumio players, drawn by Glass's engine on the player's own screen, with no browser on the device. Part of the [evo framework](https://evoframework.org) family.
 
@@ -40,7 +40,7 @@ The Search tile opens a keyboard the face draws: four rows of keys with the digi
 
 ## The queue
 
-The queue is a list over the theme. The More sheet's Queue tile opens it: the tracks with their numbers, their covers (fetched around the playing track, a note where none has come), artists, albums and lengths, the playing track marked in the accent, a tap on a row playing from there, a drag scrolling, and the way out before the title shutting it, pointing where the shape leaves (down for the sheet, right for the drawer, left for the whole screen); a tap beside a sheet or a drawer shuts it too. The list takes the shape the look names, by the screen or as chosen: a sheet rising over the theme, a drawer at the right, or the whole screen; [[Face-Themes]] has the key, and the Manager's look panel has it under Lists. The same list is on the player's screen, in the Face tab and on the remotes.
+The queue is a list over the theme. The More sheet's Queue tile opens it: the tracks with their numbers, their covers (fetched around the playing track, a note where none has come), artists, albums and lengths, the playing track marked in the accent, a tap on a row playing from there, a drag scrolling, and the way out before the title shutting it, pointing where the shape leaves (down for the sheet, right for the drawer, left for the whole screen); a tap beside a sheet or a drawer shuts it too. A drag to the left on a row swipes it to a bin, and a tap on the bin takes the track out of the queue; a touch anywhere else lets the row back. Clear, at the header's right end, empties the queue and asks once: the header says how many tracks, a second press does it, a touch elsewhere withdraws it. The list takes the shape the look names, by the screen or as chosen: a sheet rising over the theme, a drawer at the right, or the whole screen; [[Face-Themes]] has the key, and the Manager's look panel has it under Lists. The same list is on the player's screen, in the Face tab and on the remotes.
 
 <p align="center"><img src="images/queue-sheet.png" width="720" alt="The queue as a sheet rising over the theme: the tracks numbered with artist, album and length, the playing one in the accent, the bar beneath"></p>
 
