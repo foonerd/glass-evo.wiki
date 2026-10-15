@@ -13,10 +13,12 @@ Volumio installs and runs as it always has, its Node backend and every plugin in
 Glass's display, the theme and its meters, with the face over it:
 
 - **A bar of controls**: previous, play or pause, next, volume down, volume up, and More. While music plays the bar is away: a touch brings it, and it leaves by itself six seconds after the last touch. While the player stands still the bar stays.
-- **More** opens a sheet above the bar with repeat, random and mute.
+- **More** opens a sheet above the bar with repeat, random, mute, the heart and the queue. The heart (from 0.10.11) is lit while the playing track is one of the player's favourites; a press adds it or takes it out, a radio going to the radio favourites, and every screen and page shows the player's word at once.
 - **Volume** moves five points a press. A finger resting on volume down mutes; while the player is muted that button shows it and unmutes.
 - **A clock and a date** when the player stands still, each in a pattern of the user's choosing. The clock is set in type or drawn: in seven or sixteen segments, as a flip clock, or as a dial with hands in four styles.
 - **A face size** for the whole face: normal, large for a hand at arm's length, car for a glance while driving.
+
+<p align="center"><img src="images/more-sheet.png" width="720" alt="The More sheet over the theme: repeat, random lit, mute, the heart lit for a favourite, and the queue"></p>
 
 While music plays and nobody touches the screen, the face shows nothing and costs nothing: the theme is the picture.
 
