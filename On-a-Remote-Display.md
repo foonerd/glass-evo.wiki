@@ -7,9 +7,9 @@ A Glass remote display is another machine showing a player's meters: a second Ra
 
 | | Standalone | Bundle |
 | --- | --- | --- |
-| Linux (x64, armv8, armv7) | yes | yes, from glass-evo 0.1.18 |
-| Windows (10 or later, 64 bit) | yes | yes, from glass-evo 0.1.19 |
-| Android (7 or later) | yes | yes, from glass-evo 0.1.20 |
+| Linux (x64, armv8, armv7) | yes | yes |
+| Windows (10 or later, 64 bit) | yes | yes |
+| Android (7 or later) | yes | yes |
 
 For a device with nothing installed, Anymote can show the same face in any browser, served by the player's manager at `/anymote`: a setting on the player's Screen tab says when ([[Choosing-the-Glass-interface]]).
 
@@ -36,7 +36,7 @@ The display and the installer scripts are signed, as Glass's are. The installer 
 
 ## Installing the bundle on Android
 
-Download `glass-evo-<version>-android.apk` to the phone or tablet, open it, and allow the install when Android asks about apps from this source. It is the same app as Glass's standalone remote, **Glass Remote**, signed with the same key: it installs over the standalone and keeps its players and settings, and the standalone installs over it again. Android itself refuses an app built on an older Glass than the one installed (the app's version, under its name in Android's app information, names the Glass it is built on and, on a bundle, "with glass-evo" and its version): change flavour to one built on the same Glass or a newer one, or uninstall first. The bar comes at a touch. Android 7 or later. From 0.2.32 on Glass 0.9.32 the app asks for access to the device's files the first time a theme from a folder on the device cannot be read, and album art shows on Android, as the Glass wiki's [Remotes](https://github.com/foonerd/glass/wiki/Remotes#on-android) page says.
+Download `glass-evo-<version>-android.apk` to the phone or tablet, open it, and allow the install when Android asks about apps from this source. It is the same app as Glass's standalone remote, **Glass Remote**, signed with the same key: it installs over the standalone and keeps its players and settings, and the standalone installs over it again. Android itself refuses an app built on an older Glass than the one installed (the app's version, under its name in Android's app information, names the Glass it is built on and, on a bundle, "with glass-evo" and its version): change flavour to one built on the same Glass or a newer one, or uninstall first. The bar comes at a touch. Android 7 or later. The app asks for access to the device's files the first time a theme from a folder on the device cannot be read, and album art shows on Android, as the Glass wiki's [Remotes](https://github.com/foonerd/glass/wiki/Remotes#on-android) page says.
 
 ## What it shows, and when
 
@@ -54,7 +54,7 @@ With the face shown, the remote is laid out as the player's screen is:
 
 - **While the player stands still**: the theme standing still, with the clock and the date over it where the look has them, and the bar of controls under them.
 - **While it plays**: the theme alone, until the screen is touched or clicked; the bar then comes, and leaves again by itself.
-- **A touch on the picture no longer plays or pauses.** It brings the bar or sends it away while music plays, and does nothing while the player stands still; a theme's own controls act as before. On the standalone remote, and on a bundle that shows the theme alone, a touch beside a theme's controls plays or pauses the player.
+- **A touch on the picture does not play or pause.** It brings the bar or sends it away while music plays, and does nothing while the player stands still; a theme's own controls act as before. On the standalone remote, and on a bundle that shows the theme alone, a touch beside a theme's controls plays or pauses the player.
 
 The look is the player's: the remote brings the look chosen on the player's Screen tab, a face theme of the user's included, with the theme, and follows a change of it. The clock tells the remote's own time.
 
@@ -62,7 +62,7 @@ The controls need a touch screen or a mouse on the remote; the clock needs neith
 
 ## Upgrading the bundle
 
-A bundle brings itself up to date from its own settings page: the **Version** panel says "glass-evo" with its version and the Glass it is built on, and looks at glass-evo's latest release when asked, a minute after every start and once a day. It follows glass-evo's releases, so it stays the bundle. From 0.2.5 the panel has **Offer test releases**, the same switch as the player's System tab and the standalone remote's: on, the bundle is offered the newest of glass-evo's last ten releases, a test release among them and said so beside its version, as soon as it is published; off, as it is unless said, the latest release only. The switch is applied with the other settings and kept in the remote's configuration.
+A bundle brings itself up to date from its own settings page: the **Version** panel says "glass-evo" with its version and the Glass it is built on, and looks at glass-evo's latest release when asked, a minute after every start and once a day. It follows glass-evo's releases, so it stays the bundle. The panel has **Offer test releases**, the same switch as the player's System tab and the standalone remote's: on, the bundle is offered the newest of glass-evo's last ten releases, a test release among them and said so beside its version, as soon as it is published; off, as it is unless said, the latest release only. The switch is applied with the other settings and kept in the remote's configuration.
 
 <p align="center"><img src="images/bundle-version.png" width="720" alt="The bundle's Version panel with Offer test releases on"></p>
 
@@ -72,11 +72,11 @@ A bundle brings itself up to date from its own settings page: the **Version** pa
 | Windows | 0.1.30 | The same from the release's zip; the display before is kept as `glass.prev.exe`. Tried under Wine, not yet on a Windows machine. |
 | Android | 0.1.31 | The panel links the new release's package; Android's own installer asks and installs it over the app, the settings kept. Not yet tried on a device. |
 
-On Linux and Windows a new version that cannot hold on is given up at its third start for the one before. The Glass Manager's Remotes tab marks a remote for which a later release is out (from Glass 0.8.58). From 0.2.30 on Glass 0.9.30 the bundle looks for its release on the player first and on GitHub second: the player's Manager keeps archives for remotes under "Install from a file" on its System tab, glass-evo's among them, and the bundle takes the newer of the two, held to the signature inside the archive, so a bundle that cannot reach GitHub upgrades from its player; the panel says when the release offered is from the player's shelf. The Glass wiki's [Remotes](https://github.com/foonerd/glass/wiki/Remotes#upgrading-a-remote) page has the whole of it.
+On Linux and Windows a new version that cannot hold on is given up at its third start for the one before. The Glass Manager's Remotes tab marks a remote for which a later release is out. The bundle looks for its release on the player first and on GitHub second: the player's Manager keeps archives for remotes under "Install from a file" on its System tab, glass-evo's among them, and the bundle takes the newer of the two, held to the signature inside the archive, so a bundle that cannot reach GitHub upgrades from its player; the panel says when the release offered is from the player's shelf. The Glass wiki's [Remotes](https://github.com/foonerd/glass/wiki/Remotes#upgrading-a-remote) page has the whole of it.
 
 ## What is blocked
 
-The bundle's page has the same **Connection** panel as the standalone remote's, from glass-evo 0.2.6 on Glass 0.9.10: each path to the player tried from the remote's side, the frames path judged from both ends by a probe the player sends on request, and the firewall rules for this remote printed in the terms a firewall takes. From glass-evo 0.2.7 on Glass 0.9.13 it has the standalone's **Assets**, **Prerequisites** and **Report** panels too, the stickers on the Connection rows with them, and a report from the bundle opens its GitHub issue at glass-evo's repository. From glass-evo 0.2.8 on Glass 0.9.14 the Assets rows carry stickers, missing in red, and a file the display does without is marked optional; from 0.2.16 on Glass 0.9.16 the files brought are behind the **Show every file** switch and each row names the meters that name the file. From 0.2.19 on Glass 0.9.22 a release of the bundle is signed, and the bundle holds its own upgrade to the signature as the standalone remote does; a release before signing installs as before. From 0.2.21 on Glass 0.9.24 the bundle's Version panel has "Install from a file" as the standalone remote has, for a remote that cannot reach GitHub: the bundle's own archive for this machine, verified by the signature inside it, with no network; the Glass wiki's Remotes page has the steps. The Glass wiki's Remotes page has the rows and their words; they are the same here.
+The bundle's page has the same **Connection** panel as the standalone remote's: each path to the player tried from the remote's side, the frames path judged from both ends by a probe the player sends on request, and the firewall rules for this remote printed in the terms a firewall takes. It has the standalone's **Assets**, **Prerequisites** and **Report** panels too, the stickers on the Connection rows with them, and a report from the bundle opens its GitHub issue at glass-evo's repository. The Assets rows carry stickers, missing in red, and a file the display does without is marked optional; the files brought are behind the **Show every file** switch and each row names the meters that name the file. A release of the bundle is signed, and the bundle holds its own upgrade to the signature as the standalone remote does; a release before signing installs as before. The bundle's Version panel has "Install from a file" as the standalone remote has, for a remote that cannot reach GitHub: the bundle's own archive for this machine, verified by the signature inside it, with no network; the Glass wiki's Remotes page has the steps. The Glass wiki's Remotes page has the rows and their words; they are the same here.
 
 ## Taking it out again
 

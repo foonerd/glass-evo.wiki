@@ -1,8 +1,10 @@
 # glass-evo
 
+This wiki describes glass-evo 0.10.18 with Glass 0.10.18, the latest releases. What changed and when is in the [changelog](https://github.com/foonerd/glass-evo/blob/main/CHANGELOG.md).
+
 The Glass interface: a face for Volumio players, drawn by Glass's engine on the player's own screen, with no browser on the device. Part of the [evo framework](https://evoframework.org) family.
 
-Its first full release is 0.2.0, with Glass 0.9.0 (7 October 2026). The Glass Manager gets it and hands the player's screen to it, the Manager's Face tab and Anymote show it in a browser, and its releases carry a bundle that puts it on Glass's remote displays. Browse, the queue and search are still to come.
+The Glass Manager gets it and hands the player's screen to it, the Manager's Face tab and Anymote show it in a browser, and its releases carry a bundle that puts it on Glass's remote displays.
 
 ## What it is
 
@@ -13,7 +15,7 @@ Volumio installs and runs as it always has, its Node backend and every plugin in
 Glass's display, the theme and its meters, with the face over it:
 
 - **A bar of controls**: previous, play or pause, next, volume down, volume up, and More. While music plays the bar is away: a touch brings it, and it leaves by itself six seconds after the last touch. While the player stands still the bar stays.
-- **More** opens a sheet above the bar: two rows of tiles with words, the player's modes above (repeat, random, mute) and the library below (from 0.10.11 the heart, lit while the playing track is one of the player's favourites, a press adding it or taking it out; from 0.10.14 browse, the queue and search). A tile that is on wears the accent.
+- **More** opens a sheet above the bar: two rows of tiles with words, the player's modes above (repeat, random, mute) and the library below (the heart, lit while the playing track is one of the player's favourites, a press adding it or taking it out; browse, the queue and search). A tile that is on wears the accent.
 - **Volume** moves five points a press. A finger resting on volume down mutes; while the player is muted that button shows it and unmutes.
 - **A clock and a date** when the player stands still, each in a pattern of the user's choosing. The clock is set in type or drawn: in seven or sixteen segments, as a flip clock, or as a dial with hands in four styles.
 - **A face size** for the whole face: normal, large for a hand at arm's length, car for a glance while driving.
@@ -24,11 +26,13 @@ While music plays and nobody touches the screen, the face shows nothing and cost
 
 ## Browsing and search
 
-From 0.10.14 the player's library, playlists, radios and every other source the player shows on its own Browse page are browsed over the theme, in the shape the look names for lists (`lists.shape`, as the queue). The Browse tile opens the sources as tiles of glass, four a row, each with its own picture or an icon and its name; a tap opens one, and what it holds comes as rows with a cover where the player has one, the title, the artist and the album, a length for a track and a chevron for what opens further. A tap on a folder, an album, an artist or a playlist opens it; a tap on a track plays it, with the rest of its list after it, as the player's own interface does; the plus at a row's right end adds the item to the queue, a folder whole. The way back at the header's left goes up a page, and out at the first; from 0.10.16 every page below the first also has a way out at the header's right end, so one tap leaves from any depth; a tap beside a sheet or a drawer shuts it. The covers come as the engine fetches them, the first of a list before the rest.
+The player's library, playlists, radios and every other source the player shows on its own Browse page are browsed over the theme, in the shape the look names for lists (`lists.shape`, as the queue). The Browse tile opens the sources as tiles of glass, four a row, each with its own picture or an icon and its name; a tap opens one, and what it holds comes as rows with a cover where the player has one, the title, the artist and the album, a length for a track and a chevron for what opens further. A tap on a folder, an album, an artist or a playlist opens it; a tap on a track plays it, with the rest of its list after it, as the player's own interface does; the plus at a row's right end adds the item to the queue, a folder whole; the play in a circle before the plus adds and plays, the queue kept: a track's list goes in after what is there and playing jumps to the track, a folder goes in whole and plays from its first. The way back at the header's left goes up a page, and out at the first; every page below the first also has a way out at the header's right end, so one tap leaves from any depth; a tap beside a sheet or a drawer shuts it. The covers come as the engine fetches them, the first of a list before the rest.
 
 <p align="center"><img src="images/browse-sources.png" width="720" alt="The sources as tiles over the theme: Favourites, Playlists, Music Library, Artists, Albums, Genres and the rest"></p>
 
 <p align="center"><img src="images/browse-list.png" width="720" alt="A list over the theme: rows with covers, titles, artists and albums, a length or a chevron, and a plus at the right"></p>
+
+<p align="center"><img src="images/browse-actions.png" width="720" alt="A row's right end: the play in a circle that adds and plays, and the plus that adds"></p>
 
 The Search tile opens a keyboard the face draws: four rows of keys with the digits, backspace, space and go. Go asks the player, and the answer comes as a list with the player's own headings between songs, albums, artists and the rest; the way back returns to the keyboard with the words kept.
 
@@ -36,7 +40,7 @@ The Search tile opens a keyboard the face draws: four rows of keys with the digi
 
 ## The queue
 
-From 0.10.7 the queue is a list over the theme. The More sheet's last tile opens it: the tracks with their numbers, artists, albums and lengths, the playing track marked in the accent, a tap on a row playing from there, a drag scrolling, and the way out before the title shutting it, pointing where the shape leaves (down for the sheet, right for the drawer, left for the whole screen); a tap beside a sheet or a drawer shuts it too. The list takes the shape the look names, by the screen or as chosen: a sheet rising over the theme, a drawer at the right, or the whole screen; [[Face-Themes]] has the key, and the Manager's look panel has it under Lists. The same list is on the player's screen, in the Face tab and on the remotes.
+The queue is a list over the theme. The More sheet's Queue tile opens it: the tracks with their numbers, their covers (fetched around the playing track, a note where none has come), artists, albums and lengths, the playing track marked in the accent, a tap on a row playing from there, a drag scrolling, and the way out before the title shutting it, pointing where the shape leaves (down for the sheet, right for the drawer, left for the whole screen); a tap beside a sheet or a drawer shuts it too. The list takes the shape the look names, by the screen or as chosen: a sheet rising over the theme, a drawer at the right, or the whole screen; [[Face-Themes]] has the key, and the Manager's look panel has it under Lists. The same list is on the player's screen, in the Face tab and on the remotes.
 
 <p align="center"><img src="images/queue-sheet.png" width="720" alt="The queue as a sheet rising over the theme: the tracks numbered with artist, album and length, the playing one in the accent, the bar beneath"></p>
 
@@ -66,14 +70,7 @@ glass-evo is built on Glass's crates rather than beside them: the renderer, the 
 
 ## What goes with what
 
-| To have | glass-evo | Glass on the player |
-| --- | --- | --- |
-| The face on the player's screen, got and kept up to date by the Manager | 0.1.13 or later with Glass 0.8.24 | 0.8.0 or later |
-| The face in the Face tab and Anymote | 0.1.14 or later | 0.8.10 or later |
-| The drawn clock faces | 0.1.15 or later | 0.8.12 or later to choose one in the Manager |
-| The bundle on a Linux remote | 0.1.18 or later | 0.8.20 or later |
-| The bundle on a Windows remote | 0.1.19 or later | 0.8.20 or later |
-| The bundle on an Android remote | 0.1.20 or later | 0.8.20 or later |
+Everything on this page is of the current pair: the Glass on the player and the glass-evo it names as the least it works with, kept in step by the Manager, which brings glass-evo along with an upgrade of Glass and does not install a glass-evo that needs a later Glass. What changed and when is in the two projects' changelogs.
 
 Glass and glass-evo each name the least of the other they work with, and the Manager keeps to it. The Manager's switch **Offer test releases** covers glass-evo's test releases as it does Glass's.
 
