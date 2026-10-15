@@ -71,6 +71,7 @@ That is the built-in look written out, every key at the value it has when a them
 | `glass.bar`, `glass.sheet` | 0.1 to 1 | How much of the glass shows over the picture. Never under a tenth, so a control cannot be made invisible while it still takes a touch. |
 | `glass.hairline` | 0 to 1 | The line along a glass's inner edge. |
 | `glass.frost` | `auto`, `on`, `off` | Whether what lies under the glass is frosted while the theme moves. `auto` follows the board: on where a frame has room for it, off on the small ones. |
+| `lists.shape` | `auto`, `sheet`, `drawer`, `screen` | From 0.10.7: the shape the queue, and later the browser, take on the screen. `auto` is a sheet over the theme on a wide screen and the whole screen on a portrait one; `sheet` is always a sheet from a third of the way down; `drawer` a drawer at the right, two fifths of the screen and never under 360 units wide; `screen` the whole screen above the bar. The Manager's look panel has it under Lists. |
 | `buttons.ink` | `ink` or `#rrggbb` | The icons' own colour; `ink` is the theme's ink. |
 | `buttons.glass`, `buttons.tint` | 0 to 1 or `bar`; a colour or `tint` | From 0.1.54: the buttons' own background: how solid the bar's glass is, or `bar` (unless said) for the look's `glass.bar`; the bar's and the More sheet's colour, or `tint` (unless said) for the look's tint. |
 | `buttons.opacity` | 0.1 to 1 | The icons' opacity. |
