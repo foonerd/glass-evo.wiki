@@ -13,14 +13,26 @@ Volumio installs and runs as it always has, its Node backend and every plugin in
 Glass's display, the theme and its meters, with the face over it:
 
 - **A bar of controls**: previous, play or pause, next, volume down, volume up, and More. While music plays the bar is away: a touch brings it, and it leaves by itself six seconds after the last touch. While the player stands still the bar stays.
-- **More** opens a sheet above the bar with repeat, random, mute, the heart and the queue. The heart (from 0.10.11) is lit while the playing track is one of the player's favourites; a press adds it or takes it out, a radio going to the radio favourites, and every screen and page shows the player's word at once.
+- **More** opens a sheet above the bar: two rows of tiles with words, the player's modes above (repeat, random, mute, and from 0.10.11 the heart, lit while the playing track is one of the player's favourites, a press adding it or taking it out) and the places below (from 0.10.14 browse, the queue and search). A tile that is on wears the accent.
 - **Volume** moves five points a press. A finger resting on volume down mutes; while the player is muted that button shows it and unmutes.
 - **A clock and a date** when the player stands still, each in a pattern of the user's choosing. The clock is set in type or drawn: in seven or sixteen segments, as a flip clock, or as a dial with hands in four styles.
 - **A face size** for the whole face: normal, large for a hand at arm's length, car for a glance while driving.
 
-<p align="center"><img src="images/more-sheet.png" width="720" alt="The More sheet over the theme: repeat, random lit, mute, the heart lit for a favourite, and the queue"></p>
+<p align="center"><img src="images/more-sheet.png" width="720" alt="The More sheet over the theme: two rows of tiles with words, the modes above and the places below"></p>
 
 While music plays and nobody touches the screen, the face shows nothing and costs nothing: the theme is the picture.
+
+## Browsing and search
+
+From 0.10.14 the player's library, playlists, radios and every other source the player shows on its own Browse page are browsed over the theme, in the shape the look names for lists (`lists.shape`, as the queue). The Browse tile opens the sources as tiles of glass, four a row, each with its own picture or an icon and its name; a tap opens one, and what it holds comes as rows with a cover where the player has one, the title, the artist and the album, a length for a track and a chevron for what opens further. A tap on a folder, an album, an artist or a playlist opens it; a tap on a track plays it, with the rest of its list after it, as the player's own interface does; the plus at a row's right end adds the item to the queue, a folder whole. The way back at the header's left goes up a page, and out at the first; a tap beside a sheet or a drawer shuts it. The covers come as the engine fetches them, the first of a list before the rest.
+
+<p align="center"><img src="images/browse-sources.png" width="720" alt="The sources as tiles over the theme: Favourites, Playlists, Music Library, Artists, Albums, Genres and the rest"></p>
+
+<p align="center"><img src="images/browse-list.png" width="720" alt="A list over the theme: rows with covers, titles, artists and albums, a length or a chevron, and a plus at the right"></p>
+
+The Search tile opens a keyboard the face draws: four rows of keys with the digits, backspace, space and go. Go asks the player, and the answer comes as a list with the player's own headings between songs, albums, artists and the rest; the way back returns to the keyboard with the words kept.
+
+<p align="center"><img src="images/search-keys.png" width="720" alt="The keyboard over the theme, the words typed above the keys"></p>
 
 ## The queue
 
