@@ -22,7 +22,7 @@ While music plays and nobody touches the screen, the face shows nothing and cost
 
 ## The queue
 
-From 0.10.7 the queue is a list over the theme. The More sheet's last tile opens it: the tracks with their numbers, artists, albums and lengths, the playing track marked in the accent, a tap on a row playing from there, a drag scrolling, and a tap beside the list shutting it. The list takes the shape the look names, by the screen or as chosen: a sheet rising over the theme, a drawer at the right, or the whole screen; [[Face-Themes]] has the key, and the Manager's look panel has it under Lists. The same list is on the player's screen, in the Face tab and on the remotes.
+From 0.10.7 the queue is a list over the theme. The More sheet's last tile opens it: the tracks with their numbers, artists, albums and lengths, the playing track marked in the accent, a tap on a row playing from there, a drag scrolling, and the close at the header's right or a tap beside the list shutting it; the whole screen has its way back at the top left instead. The list takes the shape the look names, by the screen or as chosen: a sheet rising over the theme, a drawer at the right, or the whole screen; [[Face-Themes]] has the key, and the Manager's look panel has it under Lists. The same list is on the player's screen, in the Face tab and on the remotes.
 
 <p align="center"><img src="images/queue-sheet.png" width="720" alt="The queue as a sheet rising over the theme: the tracks numbered with artist, album and length, the playing one in the accent, the bar beneath"></p>
 
