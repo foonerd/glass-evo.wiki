@@ -13,4 +13,4 @@ On a player with glass-evo the same tab adds four things:
 
 The owner and "The Face tab and Anymote show" are on the tab wherever glass-evo is installed. Face size and the look are shown where glass-evo has a binary for the player and the screen is its own or one it could hold; a player with no screen glass-evo can draw on by itself is told so, and keeps its kiosk.
 
-The backlight is read and shown on the Manager's Status tab. Its brightness and the idle timing, which the Touch Display plugin sets while the kiosk runs, are not yet glass-evo's to set.
+The backlight is read and shown on the Manager's Status tab. From 0.10.5 the panel's power and a backlight's brightness are set from the Screen tab and from Volumio's `glass_screen` endpoint, for an IR remote, a script or Home Assistant: the Glass wiki's [Screen power](https://github.com/foonerd/glass/wiki/Screen-Power) page has the whole of it. A look that goes black after its idle minutes switches the panel off the same way, and switches it back on when music or a touch wakes it; a panel switched off by hand stays off until a hand, the endpoint or a touch says otherwise.
