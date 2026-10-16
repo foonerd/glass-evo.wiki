@@ -14,7 +14,7 @@ Volumio installs and runs as it always has, its Node backend and every plugin in
 
 Glass's display, the theme and its meters, with the face over it:
 
-- **A bar of controls**: previous, play or pause, next, volume down, volume up, and More. While music plays the bar is away: a touch brings it, and it leaves by itself six seconds after the last touch. While the player stands still the bar stays.
+- **A bar of controls**: previous, play or pause, next, volume down, volume up, and More. While music plays the bar is away: a touch brings it, and it leaves by itself six seconds after the last touch. While the player stands still the bar stays, unless the look says it leaves the idle screen too, the same way.
 - **More** opens a sheet above the bar: two rows of tiles with words, the player's modes above (repeat, random, mute) and the library below (the heart, lit while the playing track is one of the player's favourites, a press adding it or taking it out; browse, the queue and search). A tile that is on wears the accent.
 - **Volume** moves five points a press. A finger resting on volume down mutes; while the player is muted that button shows it and unmutes.
 - **A clock and a date** when the player stands still, each in a pattern of the user's choosing. The clock is set in type or drawn: in seven or sixteen segments, as a flip clock, or as a dial with hands in four styles.
