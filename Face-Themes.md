@@ -74,6 +74,7 @@ That is the built-in look written out, every key at the value it has when a them
 | `lists.shape` | `auto`, `sheet`, `drawer`, `screen` | The shape the queue, and later the browser, take on the screen. `auto` is a sheet over the theme on a wide screen and the whole screen on a portrait one; `sheet` is always a sheet from a third of the way down; `drawer` a drawer at the right, two fifths of the screen and never under 360 units wide; `screen` the whole screen above the bar. The Manager's look panel has it under Lists. |
 | `buttons.ink` | `ink` or `#rrggbb` | The icons' own colour; `ink` is the theme's ink. |
 | `buttons.glass`, `buttons.tint` | 0 to 1 or `bar`; a colour or `tint` | The buttons' own background: how solid the bar's glass is, or `bar` (unless said) for the look's `glass.bar`; the bar's and the More sheet's colour, or `tint` (unless said) for the look's tint. |
+| `buttons.show` | `on` or `off` | Whether the bar of controls and its sheet are drawn at all; off for a screen no finger reaches. The clock, the date and the forecast stay, and a theme's own touch controls still act. A remote lays its own word over it on its settings page. |
 | `buttons.opacity` | 0.1 to 1 | The icons' opacity. |
 | `clock.show` | `on`, `off` | Whether there is a clock when nothing plays. |
 | `clock.format` | a pattern | What the clock says: `%H:%M` is 13:05, `%H:%M:%S` adds the seconds, `%-I:%M %p` is 1:05 PM. |
