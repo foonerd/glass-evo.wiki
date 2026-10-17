@@ -75,6 +75,7 @@ That is the built-in look written out, every key at the value it has when a them
 | `buttons.ink` | `ink` or `#rrggbb` | The icons' own colour; `ink` is the theme's ink. |
 | `buttons.glass`, `buttons.tint` | 0 to 1 or `bar`; a colour or `tint` | The buttons' own background: how solid the bar's glass is, or `bar` (unless said) for the look's `glass.bar`; the bar's and the More sheet's colour, or `tint` (unless said) for the look's tint. |
 | `buttons.show` | `on` or `off` | Whether the bar of controls and its sheet are drawn at all; off for a screen no finger reaches. The clock, the date and the forecast stay, and a theme's own touch controls still act. A remote lays its own word over it on its settings page. |
+| `power.ask` | `screen` or `hold` | How the Power page asks before it acts: `screen`, a second screen with a large Power off and a Cancel that cancels by itself after eight seconds, the one a look starts with; `hold`, the tile held for two seconds while a ring fills. The look panel has it under Buttons as "Power asks". |
 | `buttons.idle` | `stay` or `leave` | While the player stands still: `stay` keeps the bar on the screen; `leave` sends it away as while music plays, six seconds after the last touch, a touch bringing it back. The look panel has it under Buttons as "While the player stands still, the bar". |
 | `buttons.opacity` | 0.1 to 1 | The icons' opacity. |
 | `clock.show` | `on`, `off` | Whether there is a clock when nothing plays. |
