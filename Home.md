@@ -1,6 +1,6 @@
 # glass-evo
 
-This wiki describes glass-evo 0.10.43 with Glass 0.10.43, the latest releases. What changed and when is in the [changelog](https://github.com/foonerd/glass-evo/blob/main/CHANGELOG.md).
+This wiki describes glass-evo 0.10.44 with Glass 0.10.44, the latest releases. What changed and when is in the [changelog](https://github.com/foonerd/glass-evo/blob/main/CHANGELOG.md).
 
 The Glass interface: a face for Volumio players, drawn by Glass's engine on the player's own screen, with no browser on the device. Part of the [evo framework](https://evoframework.org) family.
 
