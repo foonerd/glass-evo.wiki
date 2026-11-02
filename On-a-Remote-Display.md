@@ -68,7 +68,7 @@ A bundle brings itself up to date from its own settings page: the **Version** pa
 
 | On | From glass-evo | What "upgrade" does |
 | --- | --- | --- |
-| Linux | 0.1.28 | Fetches the release's archive, checks it against the release's checksum, tries the new display, puts it in place of the one that runs (kept beside it as `glass.prev`) and starts again as it. |
+| Linux | 0.1.28 | Fetches the release's archive, checks it against the release's checksum, tries the new display, puts it in place of the one that runs (kept beside it as `glass.prev`) and starts again as it, in its own process, however it was started; its settings page follows the restart and reloads itself. A bundle on Glass 0.11.1 or earlier started from the desktop entry leaves at that restart without starting again, once: start it from the menu after that upgrade. |
 | Windows | 0.1.30 | The same from the release's zip; the display before is kept as `glass.prev.exe`. Tried under Wine, not yet on a Windows machine. |
 | Android | 0.1.31 | The panel links the new release's package; Android's own installer asks and installs it over the app, the settings kept. Not yet tried on a device. |
 
