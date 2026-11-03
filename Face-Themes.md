@@ -57,6 +57,8 @@ clock = 144
 date = 40
 ```
 
+The names of the days and the months in the date line come in the player's language, as Volumio's settings have it (every language Volumio offers), English where it names none.
+
 That is the built-in look written out, every key at the value it has when a theme leaves it out; [`themes/Example/face.txt`](https://github.com/foonerd/glass-evo/blob/main/themes/Example/face.txt) in the repository is the same file with a note on every key. Start from it and change what you want.
 
 ## The keys
