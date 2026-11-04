@@ -1,6 +1,6 @@
 # glass-evo
 
-This wiki describes glass-evo 0.11.17 with Glass 0.11.17, the latest releases. What changed and when is in the [changelog](https://github.com/foonerd/glass-evo/blob/main/CHANGELOG.md).
+This wiki describes glass-evo 0.11.19 with Glass 0.11.19, the latest releases. What changed and when is in the [changelog](https://github.com/foonerd/glass-evo/blob/main/CHANGELOG.md).
 
 The Glass interface: a face for Volumio players, drawn by Glass's engine on the player's own screen, with no browser on the device. Part of the [evo framework](https://evoframework.org) family.
 
@@ -50,10 +50,6 @@ The queue is a list over the theme. The More sheet's Queue tile opens it: the tr
 <p align="center"><img src="images/queue-drawer.png" width="720" alt="The queue as a drawer at the right, the theme's discs still in view"></p>
 
 <p align="center"><img src="images/queue-screen.png" width="720" alt="The queue over the whole screen above the bar, its way out at the top left"></p>
-
-## What is to come
-
-Browsing across every source a plugin provides, search, the settings pages, and idle faces beyond the clock. The [changelog](https://github.com/foonerd/glass-evo/blob/main/CHANGELOG.md) has what lands.
 
 ## The look
 
