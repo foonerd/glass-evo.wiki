@@ -58,7 +58,7 @@ With the face shown, the remote is laid out as the player's screen is:
 
 The look is the player's: the remote brings the look chosen on the player's Screen tab, a face theme of the user's included, with the theme, and follows a change of it. The clock tells the remote's own time.
 
-The controls need a touch screen or a mouse on the remote; the clock needs neither. The player needs Glass 0.8.20 or later: an older one does not say whose its screen is, and the first choice then shows the theme alone. Before Glass 0.8.36 the first choice read "what the player's screen shows".
+The controls need a touch screen or a mouse on the remote; the clock needs neither.
 
 ## Upgrading the bundle
 
@@ -66,11 +66,11 @@ A bundle brings itself up to date from its own settings page: the **Version** pa
 
 <p align="center"><img src="images/bundle-version.png" width="720" alt="The bundle's Version panel with Offer test releases on"></p>
 
-| On | From glass-evo | What "upgrade" does |
-| --- | --- | --- |
-| Linux | 0.1.28 | Fetches the release's archive, checks it against the release's checksum, tries the new display, puts it in place of the one that runs (kept beside it as `glass.prev`) and starts again as it, in its own process, however it was started; its settings page follows the restart and reloads itself. A bundle on Glass 0.11.1 or earlier started from the desktop entry leaves at that restart without starting again, once: start it from the menu after that upgrade. |
-| Windows | 0.1.30 | The same from the release's zip; the display before is kept as `glass.prev.exe`. Tried under Wine, not yet on a Windows machine. |
-| Android | 0.1.31 | The panel links the new release's package; Android's own installer asks and installs it over the app, the settings kept. Not yet tried on a device. |
+| On | What "upgrade" does |
+| --- | --- |
+| Linux | Fetches the release's archive, checks it against the release's checksum, tries the new display, puts it in place of the one that runs (kept beside it as `glass.prev`) and starts again as it, in its own process, however it was started; its settings page follows the restart and reloads itself. |
+| Windows | The same from the release's zip; the display before is kept as `glass.prev.exe`. |
+| Android | The panel links the new release's package; Android's own installer asks and installs it over the app, the settings kept. |
 
 On Linux and Windows a new version that cannot hold on is given up at its third start for the one before. The Glass Manager's Remotes tab marks a remote for which a later release is out. The bundle looks for its release on the player first and on GitHub second: the player's Manager keeps archives for remotes under "Install from a file" on its System tab, glass-evo's among them, and the bundle takes the newer of the two, held to the signature inside the archive, so a bundle that cannot reach GitHub upgrades from its player; the panel says when the release offered is from the player's shelf. The Glass wiki's [Remotes](https://github.com/foonerd/glass/wiki/Remotes#upgrading-a-remote) page has the whole of it.
 

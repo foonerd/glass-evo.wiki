@@ -12,7 +12,7 @@ Three things are chosen, each by itself, all in the Glass Manager (`http://<play
 
 ## Getting it
 
-In the Glass Manager, on the **System** tab, under Glass's own release (Glass 0.8.0 or later): **Get glass-evo**. The release is downloaded from GitHub, checked against its checksum, and installed; nothing changes on the screen. The same panel updates it, goes back to the version before, and removes it. **Remove** is refused while glass-evo owns the screen: give the screen back to the kiosk first, on the Screen tab. Face themes of your own and your adjustments stay when it is removed.
+In the Glass Manager, on the **System** tab, under Glass's own release: **Get glass-evo**. The release is downloaded from GitHub, checked against its checksum, and installed; nothing changes on the screen. The same panel updates it, goes back to the version before, and removes it. **Remove** is refused while glass-evo owns the screen: give the screen back to the kiosk first, on the Screen tab. Face themes of your own and your adjustments stay when it is removed.
 
 ![glass-evo on the Manager's System tab](images/system-glass-evo.png)
 
