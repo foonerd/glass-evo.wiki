@@ -216,6 +216,9 @@ The keys, with their values as the panel writes them:
 | `idle.slide.transition` | `none`, `fade`, `merge` | At once; a fade out to the ground and in; the two merged. `fade` unless set. |
 | `idle.slide.ms` | 0 to 10000 | How long the change takes, in milliseconds; 500 unless set. |
 | `idle.slide.motion` | `on`, `off` | A slow drift and zoom over the picture while it shows, the Ken Burns way: the zoom in sixteen steps over the picture's time, the drift from one corner towards the opposite. The Light and Minimal performance profiles hold it off. |
+| `idle.guard` | `on`, `off` | The burn-in guard for OLED and plasma panels: the clock, the date and the forecast, with their glass, shift as one by a few pixels every few minutes, so no bright pixel stands still for long. Off unless said. |
+| `idle.guard.px` | 1 to 16 | How far the shift may go on each axis, in pixels; 6 unless said. |
+| `idle.guard.every` | 1 to 30 | Minutes between one shift and the next; 3 unless said. |
 
 
 ## The clock and the date on the grid
