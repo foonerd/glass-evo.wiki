@@ -202,6 +202,22 @@ In a face theme the two keys are `[idle] picture` (a file's name in that folder;
 
 The Face tab, Anymote and the remote displays show the picture when nothing plays too, behind the clock as the player's screen does: a browser view asks the page for it as it asks for album art, a remote brings it beside the faces it syncs. The look panel's likeness paints it as its own backdrop.
 
+### The pictures in turn
+
+With more than one picture on the player, the look may show them all in turn: **Pictures in turn** in the look panel's Backgrounds section, off unless turned on; on, every picture of the folder shows in turn behind the clock and the date, the chosen one first, each for the minutes set, in the folder's order or at random (never the same twice in a row), with a transition between them and, where the board allows, a slow drift and zoom over each while it shows. The player keeps the clock and tells the face the next picture as a line, so the picture changes live, on the player's screen and in every browser view alike, and a page that opens mid-show starts on the picture showing.
+
+The keys, with their values as the panel writes them:
+
+| Key | Values | Meaning |
+| --- | --- | --- |
+| `idle.slide` | `on`, `off` | The pictures in turn; off, the picture `idle.picture` names shows alone. |
+| `idle.slide.every` | 1 to 240 | Minutes each picture shows before the next; 10 unless set. |
+| `idle.slide.random` | `on`, `off` | A random one each time, never the same twice in a row; off, the folder's order. |
+| `idle.slide.transition` | `none`, `fade`, `merge` | At once; a fade out to the ground and in; the two merged. `fade` unless set. |
+| `idle.slide.ms` | 0 to 10000 | How long the change takes, in milliseconds; 500 unless set. |
+| `idle.slide.motion` | `on`, `off` | A slow drift and zoom over the picture while it shows, the Ken Burns way: the zoom in sixteen steps over the picture's time, the drift from one corner towards the opposite. The Light and Minimal performance profiles hold it off. |
+
+
 ## The clock and the date on the grid
 
 The idle screen has a grid of nine cells above the bar, three rows by three columns in equal thirds: `top`, `middle`, `bottom` by `left`, `centre`, `right`. The clock can occupy one cell or a block of neighbouring cells (`clock.place`), stand inside what it occupies where `clock.align` says, and keep `clock.margin` from the sides it is aligned to. A size the look comes with is fitted to the cells; a size the user set is kept and runs over them where it is larger: over the side it is aligned to, its far edge the margin from the cells' far side, so that `top` always moves a large clock up and `left` always left; in the middle, over both sides alike. A clock with no place stands, and a date placed above or below a clock that is on the grid has the middle to itself.
