@@ -32,7 +32,7 @@ Download `glass-evo-<version>-windows-x64.zip`, unpack it whole and run its inst
 powershell -ExecutionPolicy Bypass -File glass-evo-<version>-windows-x64\remote\windows\install.ps1
 ```
 
-The display and the installer scripts are signed, as Glass's are. The bundle carries the movie's decoder beside the display (`evovpeg.exe` and `evovprobe.exe`), as Glass's archive does. The installer says which flavour it installed; the bundle takes the standalone's place under the same Start menu entries (**Glass Remote**, **Glass Remote Settings**), and the settings stay. `install.ps1 -Startup` also starts the display with the session. The clock reads Windows' local time.
+The display, the installer scripts and the movie's decoder beside the display (`evovpeg.exe` and `evovprobe.exe`, which the bundle carries as Glass's archive does) are signed, as Glass's are. The installer says which flavour it installed; the bundle takes the standalone's place under the same Start menu entries (**Glass Remote**, **Glass Remote Settings**), and the settings stay. `install.ps1 -Startup` also starts the display with the session. The clock reads Windows' local time.
 
 ## Installing the bundle on Android
 
