@@ -44,11 +44,11 @@ The remote's settings page, on port 5583 of the remote, ends the line under its 
 
 | Choice | While glass-evo owns the player's screen | While the kiosk owns it |
 | --- | --- | --- |
-| **the Glass interface while glass-evo holds the player's screen** (as installed) | the theme with the face over it | the theme alone |
-| **the Glass interface always** | the theme with the face over it | the theme with the face over it |
+| **the Glass interface while glass-evo holds the player's screen** | the theme with the face over it | the theme alone |
+| **the Glass interface always** (as installed) | the theme with the face over it | the theme with the face over it |
 | **the theme alone** | the theme alone, as the standalone | the theme alone |
 
-The choice is this remote's own, kept on the remote, and apart from the player's "The Face tab and Anymote show", which is for the browser views. The page's Status panel says how it stands now and why: **Glass interface: shown** or **not shown**, with what this remote is set to and whose the player's screen is, and where the kiosk holds that screen, the choice that shows the interface whatever the player's screen does. The remote's log says the same. The first choice follows the player's screen as it changes hands, however the remote takes its theme.
+A fresh install shows the interface always, whoever holds the player's screen. A remote that has its settings keeps its choice through an upgrade, and the bundle installed over the standalone takes the standalone's settings, which follow the player's screen. The choice is this remote's own, kept on the remote, and apart from the player's "The Face tab and Anymote show", which is for the browser views. The page's Status panel says how it stands now and why: **Glass interface: shown** or **not shown**, with what this remote is set to and whose the player's screen is, and where the kiosk holds that screen, the choice that shows the interface whatever the player's screen does. The remote's log says the same. The first choice follows the player's screen as it changes hands, however the remote takes its theme.
 
 The same panel has a switch, **Change how this remote takes its theme from the Themes gallery**, off as installed. On, the gallery's header on this remote names Player, Own and Folder, the three ways of the page's Theme panel, the one in force lit, and a touch on another changes to it ([Glass's Remotes page](https://github.com/foonerd/glass/wiki/Remotes) has the whole of it).
 
