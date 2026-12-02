@@ -50,6 +50,8 @@ The remote's settings page, on port 5583 of the remote, ends the line under its 
 
 The choice is this remote's own, kept on the remote, and apart from the player's "The Face tab and Anymote show", which is for the browser views. The page's Status panel says how it stands now, **Glass interface: shown** or **not shown**, and the remote's log says why: what this remote is set to and whose the player's screen is. The first choice follows the player's screen as it changes hands, however the remote takes its theme.
 
+The same panel has a switch, **Change how this remote takes its theme from the Themes gallery**, off as installed. On, the gallery's header on this remote names Player, Own and Folder, the three ways of the page's Theme panel, the one in force lit, and a touch on another changes to it ([Glass's Remotes page](https://github.com/foonerd/glass/wiki/Remotes) has the whole of it).
+
 With the face shown, the remote is laid out as the player's screen is:
 
 - **While the player stands still**: the theme standing still, with the clock and the date over it where the look has them, and the bar of controls under them.
