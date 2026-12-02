@@ -48,7 +48,7 @@ The remote's settings page, on port 5583 of the remote, ends the line under its 
 | **the Glass interface always** | the theme with the face over it | the theme with the face over it |
 | **the theme alone** | the theme alone, as the standalone | the theme alone |
 
-The choice is this remote's own, kept on the remote, and apart from the player's "The Face tab and Anymote show", which is for the browser views. The page's Status panel says how it stands now, **Glass interface: shown** or **not shown**, and the remote's log says why: what this remote is set to and whose the player's screen is.
+The choice is this remote's own, kept on the remote, and apart from the player's "The Face tab and Anymote show", which is for the browser views. The page's Status panel says how it stands now, **Glass interface: shown** or **not shown**, and the remote's log says why: what this remote is set to and whose the player's screen is. The first choice follows the player's screen as it changes hands, however the remote takes its theme.
 
 With the face shown, the remote is laid out as the player's screen is:
 
