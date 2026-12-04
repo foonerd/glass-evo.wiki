@@ -52,6 +52,8 @@ A fresh install shows the interface always, whoever holds the player's screen. A
 
 The same panel has a switch, **Change how this remote takes its theme from the Themes gallery**, off as installed. On, the gallery's header on this remote names Player, Own and Folder, the three ways of the page's Theme panel, the one in force lit, and a touch on another changes to it ([Glass's Remotes page](https://github.com/foonerd/glass/wiki/Remotes) has the whole of it).
 
+It has a second switch, **Open the player's Volumio page from the sheet**, off as installed. On, the sheet behind More has one more tile on this remote, **Volumio**, at the top of a column of its own at the sheet's left, and a touch on it opens the player's own Volumio page in the browser the machine opens an address with. The sheet shuts and the remote keeps running behind the browser. The other tiles stand where they stand without it ([Glass's Remotes page](https://github.com/foonerd/glass/wiki/Remotes) has the whole of it).
+
 With the face shown, the remote is laid out as the player's screen is:
 
 - **While the player stands still**: the theme standing still, with the clock and the date over it where the look has them, and the bar of controls under them.
