@@ -60,7 +60,7 @@ With the face shown, the remote is laid out as the player's screen is:
 - **While it plays**: the theme alone, until the screen is touched or clicked; the bar then comes, and leaves again by itself.
 - **A touch on the picture does not play or pause.** It brings the bar or sends it away while music plays, and does nothing while the player stands still; a theme's own controls act as before. On the standalone remote, and on a bundle that shows the theme alone, a touch beside a theme's controls plays or pauses the player.
 
-The look is the player's: the remote brings the look chosen on the player's Screen tab, a face theme of the user's included, with the theme, and follows a change of it. The clock tells the remote's own time.
+The look is the player's: the remote brings the look chosen on the player's Screen tab, a face theme of the user's included, with the theme, and follows a change of it. The clock tells the remote's own time. The forecast is the player's reading and leaves the remote's screen when that reading ends, three hours after it was read, also with the player switched off.
 
 The controls need a touch screen or a mouse on the remote; the clock needs neither.
 
