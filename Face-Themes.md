@@ -135,7 +135,7 @@ A pattern says what shows and in which order, in the notation of `strftime`. The
 | `%p` | AM or PM | `%b` | the month short, Oct |
 | `%Y` | the year, 2026 | `%m` | the month as a number, 10 |
 
-A minus after the per cent sign drops a leading zero: `%-d` is 1, `%-I` is 1. Anything else in a pattern stands as written: `%A, %B %-d` is Thursday, October 1. Day and month names are in English for now.
+A minus after the per cent sign drops a leading zero: `%-d` is 1, `%-I` is 1. Anything else in a pattern stands as written: `%A, %B %-d` is Thursday, October 1. Day and month names are in the player's language, and in English where the face has no names for that language.
 
 ## The looks that ship
 
@@ -194,7 +194,7 @@ In a face theme the two keys are `[idle] picture` (a file's name in that folder;
 
 ![Screen off after, and the fade, in the Backgrounds section](images/look-screen-off.png)
 
-**When the player stops.** "When the player stops" in the Backgrounds section says when the idle screen comes: "The clock at once" (the default, unless the look says) or "After the persist period". With the second, while the plugin keeps the display after a pause or a stop (its own "Keep Display Active After Pause/Stop", with its countdown where that is chosen), the theme stays, and the clock, the date, the forecast and the picture come when that period ends. In a face theme the key is `[idle] wait`, `none` or `persist`. With either, the face allows a stop five seconds between two tracks.
+**When the player stops.** "When the player stops" in the Backgrounds section says when the idle screen comes: "The clock at once" (the default, unless the look says) or "After the persist period". With the second, while the plugin keeps the display after a pause or a stop (its own "Keep display active after pause/stop", with its countdown where that is chosen), the theme stays, and the clock, the date, the forecast and the picture come when that period ends. In a face theme the key is `[idle] wait`, `none` or `persist`. With either, the face allows a stop five seconds between two tracks.
 
 ![When the player stops, in the Backgrounds section](images/look-idle-wait.png)
 

@@ -8,7 +8,7 @@ On a player with glass-evo the same tab adds four things:
 
 - **The screen's owner**, the kiosk or glass-evo, with the button that hands the screen over or back: [[Choosing-the-Glass-interface]].
 - **Face size**: Normal, Large for a hand at arm's length, Car for a glance while driving. It scales every piece of the face together.
-- **The Face tab and Anymote show**: whether the browser views carry the face over the theme. What each of its three choices means is on [[Choosing-the-Glass-interface]], under "In a browser".
+- **The Face tab and Anymote show**: whether the browser views carry the face over the theme. What each of its three choices means is under [[In a browser: the Face tab and Anymote|Choosing-the-Glass-interface#in-a-browser-the-face-tab-and-anymote]].
 - **How the screen looks**: the looks to choose from and their adjustments, on [[Face-Themes]].
 
 The owner and "The Face tab and Anymote show" are on the tab wherever glass-evo is installed. Face size and the look are shown where glass-evo has a binary for the player and the screen is its own or one it could hold; a player with no screen glass-evo can draw on by itself is told so, and keeps its kiosk.
